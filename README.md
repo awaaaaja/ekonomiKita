@@ -90,6 +90,70 @@ erDiagram
     dim_waktu ||--o{ fact_ekonomi : ""
 ```
 
+## Pentaho ETL Flow
+
+### Transformation per Indikator (`.ktr`)
+
+```mermaid
+flowchart TD
+    subgraph TPT["extract_transform_tpt.ktr"]
+        A1[CSV Input TPT] --> B1{Filter Provinsi Valid}
+        B1 -->|Valid| C1[Database Lookup\nProvinsi → id_provinsi]
+        B1 -->|Invalid| D1[Error Log]
+        C1 --> E1[Row Normaliser\nReshape to Long Format]
+        E1 --> F1[Calculator\nid_waktu = tahun*10+1]
+        F1 --> G1[Calculator\nHitung Growth %]
+        G1 --> H1[Add Constants\njenis_indikator=TPT,\nsatuan=Persen,\nid_sektor=NULL]
+        H1 --> I1[Select Values]
+        I1 --> J1[Table Output\nstaging_ekonomi]
+    end
+
+    subgraph UMP["extract_transform_ump.ktr"]
+        A2[CSV Input UMP] --> B2{Filter Provinsi Valid}
+        B2 -->|Valid| C2[Database Lookup\nProvinsi → id_provinsi]
+        B2 -->|Invalid| D2[Error Log]
+        C2 --> E2[Row Normaliser\nReshape to Long Format]
+        E2 --> F2[Add Constants\njenis_indikator=UMP,\nsatuan=Rupiah,\nid_sektor=NULL]
+        F2 --> G2[Group By + Sort\nby id_provinsi, tahun]
+        G2 --> H2[Calculator\nGrowth % via Lag]
+        H2 --> I2[Select Values]
+        I2 --> J2[Table Output\nstaging_ekonomi]
+    end
+
+    subgraph PDRB["extract_transform_pdrb.ktr"]
+        A3[CSV Input PDRB] --> B3{Filter Provinsi\n+ Sektor Valid}
+        B3 -->|Valid| C3[Database Lookup\nProvinsi → id_provinsi]
+        B3 -->|Invalid| D3[Error Log]
+        C3 --> E3[Database Lookup\nSektor → id_sektor]
+        E3 --> F3[Row Normaliser\nReshape to Long Format]
+        F3 --> G3[Add Constants\njenis_indikator=PDRB,\nsatuan=Miliar Rupiah]
+        G3 --> H3[Group By\nid_provinsi + id_sektor]
+        H3 --> I3[Calculator\nGrowth % per grup]
+        I3 --> J3[Select Values]
+        J3 --> K3[Table Output\nstaging_ekonomi]
+    end
+```
+
+### Job Orchestrasi (`.kjb`)
+
+```mermaid
+flowchart TD
+    START([START]) --> S1[Truncate Staging]
+    S1 --> S2[Run TPT\nTransformation]
+    S2 -->|Success| S3[Run UMP\nTransformation]
+    S2 -->|Failure| FAIL[Log Failure] --> ABORT([Abort])
+    S3 -->|Success| S4[Run PDRB\nTransformation]
+    S3 -->|Failure| FAIL
+    S4 -->|Success| S5[Validasi Row Count\n& Nilai]
+    S4 -->|Failure| FAIL
+    S5 -->|Pass| S6[Truncate Fact Table]
+    S5 -->|Fail| FAIL
+    S6 --> S7[Load Staging → Fact\nINSERT INTO fact_ekonomi]
+    S7 --> S8[Validasi Final\nCOUNT >= 4500]
+    S8 -->|Pass| SUCCESS[Log Success] --> DONE([Success])
+    S8 -->|Fail| FAIL
+```
+
 ## Tech Stack
 
 | Layer | Teknologi |
