@@ -1,0 +1,2661 @@
+id_provinsi,id_sektor,id_waktu,jenis_indikator,nilai,satuan,pertumbuhan_persen
+1,1,20202,PDRB,5200.0,Miliar Rupiah,
+1,2,20202,PDRB,5300.0,Miliar Rupiah,
+1,3,20202,PDRB,5400.0,Miliar Rupiah,
+1,6,20202,PDRB,5500.0,Miliar Rupiah,
+1,7,20202,PDRB,5600.0,Miliar Rupiah,
+1,8,20202,PDRB,5700.0,Miliar Rupiah,
+1,11,20202,PDRB,5800.0,Miliar Rupiah,
+1,17,20202,PDRB,5900.0,Miliar Rupiah,
+1,1,20212,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20212,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20212,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20212,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20212,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20212,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20212,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20212,PDRB,5900.0,Miliar Rupiah,0.0
+1,1,20222,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20222,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20222,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20222,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20222,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20222,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20222,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20222,PDRB,5900.0,Miliar Rupiah,0.0
+1,1,20232,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20232,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20232,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20232,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20232,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20232,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20232,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20232,PDRB,5900.0,Miliar Rupiah,0.0
+1,1,20242,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20242,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20242,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20242,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20242,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20242,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20242,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20242,PDRB,5900.0,Miliar Rupiah,0.0
+1,1,20252,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20252,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20252,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20252,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20252,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20252,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20252,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20252,PDRB,5900.0,Miliar Rupiah,0.0
+1,1,20262,PDRB,5200.0,Miliar Rupiah,0.0
+1,2,20262,PDRB,5300.0,Miliar Rupiah,0.0
+1,3,20262,PDRB,5400.0,Miliar Rupiah,0.0
+1,6,20262,PDRB,5500.0,Miliar Rupiah,0.0
+1,7,20262,PDRB,5600.0,Miliar Rupiah,0.0
+1,8,20262,PDRB,5700.0,Miliar Rupiah,0.0
+1,11,20262,PDRB,5800.0,Miliar Rupiah,0.0
+1,17,20262,PDRB,5900.0,Miliar Rupiah,0.0
+2,1,20202,PDRB,5400.0,Miliar Rupiah,
+2,2,20202,PDRB,5500.0,Miliar Rupiah,
+2,3,20202,PDRB,5600.0,Miliar Rupiah,
+2,6,20202,PDRB,5700.0,Miliar Rupiah,
+2,7,20202,PDRB,5800.0,Miliar Rupiah,
+2,8,20202,PDRB,5900.0,Miliar Rupiah,
+2,11,20202,PDRB,6000.0,Miliar Rupiah,
+2,17,20202,PDRB,6100.0,Miliar Rupiah,
+2,1,20212,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20212,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20212,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20212,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20212,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20212,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20212,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20212,PDRB,6100.0,Miliar Rupiah,0.0
+2,1,20222,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20222,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20222,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20222,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20222,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20222,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20222,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20222,PDRB,6100.0,Miliar Rupiah,0.0
+2,1,20232,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20232,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20232,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20232,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20232,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20232,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20232,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20232,PDRB,6100.0,Miliar Rupiah,0.0
+2,1,20242,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20242,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20242,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20242,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20242,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20242,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20242,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20242,PDRB,6100.0,Miliar Rupiah,0.0
+2,1,20252,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20252,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20252,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20252,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20252,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20252,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20252,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20252,PDRB,6100.0,Miliar Rupiah,0.0
+2,1,20262,PDRB,5400.0,Miliar Rupiah,0.0
+2,2,20262,PDRB,5500.0,Miliar Rupiah,0.0
+2,3,20262,PDRB,5600.0,Miliar Rupiah,0.0
+2,6,20262,PDRB,5700.0,Miliar Rupiah,0.0
+2,7,20262,PDRB,5800.0,Miliar Rupiah,0.0
+2,8,20262,PDRB,5900.0,Miliar Rupiah,0.0
+2,11,20262,PDRB,6000.0,Miliar Rupiah,0.0
+2,17,20262,PDRB,6100.0,Miliar Rupiah,0.0
+3,1,20202,PDRB,5600.0,Miliar Rupiah,
+3,2,20202,PDRB,5700.0,Miliar Rupiah,
+3,3,20202,PDRB,5800.0,Miliar Rupiah,
+3,6,20202,PDRB,5900.0,Miliar Rupiah,
+3,7,20202,PDRB,6000.0,Miliar Rupiah,
+3,8,20202,PDRB,6100.0,Miliar Rupiah,
+3,11,20202,PDRB,6200.0,Miliar Rupiah,
+3,17,20202,PDRB,6300.0,Miliar Rupiah,
+3,1,20212,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20212,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20212,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20212,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20212,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20212,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20212,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20212,PDRB,6300.0,Miliar Rupiah,0.0
+3,1,20222,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20222,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20222,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20222,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20222,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20222,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20222,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20222,PDRB,6300.0,Miliar Rupiah,0.0
+3,1,20232,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20232,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20232,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20232,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20232,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20232,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20232,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20232,PDRB,6300.0,Miliar Rupiah,0.0
+3,1,20242,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20242,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20242,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20242,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20242,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20242,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20242,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20242,PDRB,6300.0,Miliar Rupiah,0.0
+3,1,20252,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20252,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20252,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20252,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20252,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20252,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20252,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20252,PDRB,6300.0,Miliar Rupiah,0.0
+3,1,20262,PDRB,5600.0,Miliar Rupiah,0.0
+3,2,20262,PDRB,5700.0,Miliar Rupiah,0.0
+3,3,20262,PDRB,5800.0,Miliar Rupiah,0.0
+3,6,20262,PDRB,5900.0,Miliar Rupiah,0.0
+3,7,20262,PDRB,6000.0,Miliar Rupiah,0.0
+3,8,20262,PDRB,6100.0,Miliar Rupiah,0.0
+3,11,20262,PDRB,6200.0,Miliar Rupiah,0.0
+3,17,20262,PDRB,6300.0,Miliar Rupiah,0.0
+4,1,20202,PDRB,5800.0,Miliar Rupiah,
+4,2,20202,PDRB,5900.0,Miliar Rupiah,
+4,3,20202,PDRB,6000.0,Miliar Rupiah,
+4,6,20202,PDRB,6100.0,Miliar Rupiah,
+4,7,20202,PDRB,6200.0,Miliar Rupiah,
+4,8,20202,PDRB,6300.0,Miliar Rupiah,
+4,11,20202,PDRB,6400.0,Miliar Rupiah,
+4,17,20202,PDRB,6500.0,Miliar Rupiah,
+4,1,20212,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20212,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20212,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20212,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20212,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20212,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20212,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20212,PDRB,6500.0,Miliar Rupiah,0.0
+4,1,20222,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20222,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20222,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20222,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20222,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20222,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20222,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20222,PDRB,6500.0,Miliar Rupiah,0.0
+4,1,20232,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20232,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20232,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20232,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20232,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20232,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20232,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20232,PDRB,6500.0,Miliar Rupiah,0.0
+4,1,20242,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20242,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20242,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20242,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20242,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20242,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20242,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20242,PDRB,6500.0,Miliar Rupiah,0.0
+4,1,20252,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20252,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20252,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20252,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20252,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20252,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20252,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20252,PDRB,6500.0,Miliar Rupiah,0.0
+4,1,20262,PDRB,5800.0,Miliar Rupiah,0.0
+4,2,20262,PDRB,5900.0,Miliar Rupiah,0.0
+4,3,20262,PDRB,6000.0,Miliar Rupiah,0.0
+4,6,20262,PDRB,6100.0,Miliar Rupiah,0.0
+4,7,20262,PDRB,6200.0,Miliar Rupiah,0.0
+4,8,20262,PDRB,6300.0,Miliar Rupiah,0.0
+4,11,20262,PDRB,6400.0,Miliar Rupiah,0.0
+4,17,20262,PDRB,6500.0,Miliar Rupiah,0.0
+5,1,20202,PDRB,6000.0,Miliar Rupiah,
+5,2,20202,PDRB,6100.0,Miliar Rupiah,
+5,3,20202,PDRB,6200.0,Miliar Rupiah,
+5,6,20202,PDRB,6300.0,Miliar Rupiah,
+5,7,20202,PDRB,6400.0,Miliar Rupiah,
+5,8,20202,PDRB,6500.0,Miliar Rupiah,
+5,11,20202,PDRB,6600.0,Miliar Rupiah,
+5,17,20202,PDRB,6700.0,Miliar Rupiah,
+5,1,20212,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20212,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20212,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20212,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20212,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20212,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20212,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20212,PDRB,6700.0,Miliar Rupiah,0.0
+5,1,20222,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20222,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20222,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20222,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20222,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20222,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20222,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20222,PDRB,6700.0,Miliar Rupiah,0.0
+5,1,20232,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20232,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20232,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20232,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20232,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20232,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20232,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20232,PDRB,6700.0,Miliar Rupiah,0.0
+5,1,20242,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20242,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20242,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20242,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20242,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20242,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20242,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20242,PDRB,6700.0,Miliar Rupiah,0.0
+5,1,20252,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20252,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20252,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20252,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20252,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20252,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20252,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20252,PDRB,6700.0,Miliar Rupiah,0.0
+5,1,20262,PDRB,6000.0,Miliar Rupiah,0.0
+5,2,20262,PDRB,6100.0,Miliar Rupiah,0.0
+5,3,20262,PDRB,6200.0,Miliar Rupiah,0.0
+5,6,20262,PDRB,6300.0,Miliar Rupiah,0.0
+5,7,20262,PDRB,6400.0,Miliar Rupiah,0.0
+5,8,20262,PDRB,6500.0,Miliar Rupiah,0.0
+5,11,20262,PDRB,6600.0,Miliar Rupiah,0.0
+5,17,20262,PDRB,6700.0,Miliar Rupiah,0.0
+6,1,20202,PDRB,6200.0,Miliar Rupiah,
+6,2,20202,PDRB,6300.0,Miliar Rupiah,
+6,3,20202,PDRB,6400.0,Miliar Rupiah,
+6,6,20202,PDRB,6500.0,Miliar Rupiah,
+6,7,20202,PDRB,6600.0,Miliar Rupiah,
+6,8,20202,PDRB,6700.0,Miliar Rupiah,
+6,11,20202,PDRB,6800.0,Miliar Rupiah,
+6,17,20202,PDRB,6900.0,Miliar Rupiah,
+6,1,20212,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20212,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20212,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20212,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20212,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20212,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20212,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20212,PDRB,6900.0,Miliar Rupiah,0.0
+6,1,20222,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20222,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20222,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20222,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20222,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20222,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20222,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20222,PDRB,6900.0,Miliar Rupiah,0.0
+6,1,20232,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20232,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20232,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20232,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20232,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20232,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20232,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20232,PDRB,6900.0,Miliar Rupiah,0.0
+6,1,20242,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20242,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20242,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20242,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20242,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20242,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20242,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20242,PDRB,6900.0,Miliar Rupiah,0.0
+6,1,20252,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20252,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20252,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20252,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20252,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20252,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20252,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20252,PDRB,6900.0,Miliar Rupiah,0.0
+6,1,20262,PDRB,6200.0,Miliar Rupiah,0.0
+6,2,20262,PDRB,6300.0,Miliar Rupiah,0.0
+6,3,20262,PDRB,6400.0,Miliar Rupiah,0.0
+6,6,20262,PDRB,6500.0,Miliar Rupiah,0.0
+6,7,20262,PDRB,6600.0,Miliar Rupiah,0.0
+6,8,20262,PDRB,6700.0,Miliar Rupiah,0.0
+6,11,20262,PDRB,6800.0,Miliar Rupiah,0.0
+6,17,20262,PDRB,6900.0,Miliar Rupiah,0.0
+7,1,20202,PDRB,6400.0,Miliar Rupiah,
+7,2,20202,PDRB,6500.0,Miliar Rupiah,
+7,3,20202,PDRB,6600.0,Miliar Rupiah,
+7,6,20202,PDRB,6700.0,Miliar Rupiah,
+7,7,20202,PDRB,6800.0,Miliar Rupiah,
+7,8,20202,PDRB,6900.0,Miliar Rupiah,
+7,11,20202,PDRB,7000.0,Miliar Rupiah,
+7,17,20202,PDRB,7100.0,Miliar Rupiah,
+7,1,20212,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20212,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20212,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20212,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20212,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20212,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20212,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20212,PDRB,7100.0,Miliar Rupiah,0.0
+7,1,20222,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20222,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20222,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20222,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20222,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20222,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20222,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20222,PDRB,7100.0,Miliar Rupiah,0.0
+7,1,20232,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20232,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20232,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20232,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20232,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20232,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20232,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20232,PDRB,7100.0,Miliar Rupiah,0.0
+7,1,20242,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20242,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20242,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20242,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20242,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20242,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20242,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20242,PDRB,7100.0,Miliar Rupiah,0.0
+7,1,20252,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20252,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20252,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20252,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20252,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20252,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20252,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20252,PDRB,7100.0,Miliar Rupiah,0.0
+7,1,20262,PDRB,6400.0,Miliar Rupiah,0.0
+7,2,20262,PDRB,6500.0,Miliar Rupiah,0.0
+7,3,20262,PDRB,6600.0,Miliar Rupiah,0.0
+7,6,20262,PDRB,6700.0,Miliar Rupiah,0.0
+7,7,20262,PDRB,6800.0,Miliar Rupiah,0.0
+7,8,20262,PDRB,6900.0,Miliar Rupiah,0.0
+7,11,20262,PDRB,7000.0,Miliar Rupiah,0.0
+7,17,20262,PDRB,7100.0,Miliar Rupiah,0.0
+8,1,20202,PDRB,6600.0,Miliar Rupiah,
+8,2,20202,PDRB,6700.0,Miliar Rupiah,
+8,3,20202,PDRB,6800.0,Miliar Rupiah,
+8,6,20202,PDRB,6900.0,Miliar Rupiah,
+8,7,20202,PDRB,7000.0,Miliar Rupiah,
+8,8,20202,PDRB,7100.0,Miliar Rupiah,
+8,11,20202,PDRB,7200.0,Miliar Rupiah,
+8,17,20202,PDRB,7300.0,Miliar Rupiah,
+8,1,20212,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20212,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20212,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20212,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20212,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20212,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20212,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20212,PDRB,7300.0,Miliar Rupiah,0.0
+8,1,20222,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20222,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20222,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20222,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20222,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20222,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20222,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20222,PDRB,7300.0,Miliar Rupiah,0.0
+8,1,20232,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20232,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20232,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20232,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20232,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20232,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20232,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20232,PDRB,7300.0,Miliar Rupiah,0.0
+8,1,20242,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20242,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20242,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20242,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20242,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20242,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20242,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20242,PDRB,7300.0,Miliar Rupiah,0.0
+8,1,20252,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20252,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20252,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20252,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20252,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20252,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20252,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20252,PDRB,7300.0,Miliar Rupiah,0.0
+8,1,20262,PDRB,6600.0,Miliar Rupiah,0.0
+8,2,20262,PDRB,6700.0,Miliar Rupiah,0.0
+8,3,20262,PDRB,6800.0,Miliar Rupiah,0.0
+8,6,20262,PDRB,6900.0,Miliar Rupiah,0.0
+8,7,20262,PDRB,7000.0,Miliar Rupiah,0.0
+8,8,20262,PDRB,7100.0,Miliar Rupiah,0.0
+8,11,20262,PDRB,7200.0,Miliar Rupiah,0.0
+8,17,20262,PDRB,7300.0,Miliar Rupiah,0.0
+9,1,20202,PDRB,6800.0,Miliar Rupiah,
+9,2,20202,PDRB,6900.0,Miliar Rupiah,
+9,3,20202,PDRB,7000.0,Miliar Rupiah,
+9,6,20202,PDRB,7100.0,Miliar Rupiah,
+9,7,20202,PDRB,7200.0,Miliar Rupiah,
+9,8,20202,PDRB,7300.0,Miliar Rupiah,
+9,11,20202,PDRB,7400.0,Miliar Rupiah,
+9,17,20202,PDRB,7500.0,Miliar Rupiah,
+9,1,20212,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20212,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20212,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20212,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20212,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20212,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20212,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20212,PDRB,7500.0,Miliar Rupiah,0.0
+9,1,20222,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20222,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20222,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20222,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20222,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20222,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20222,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20222,PDRB,7500.0,Miliar Rupiah,0.0
+9,1,20232,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20232,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20232,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20232,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20232,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20232,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20232,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20232,PDRB,7500.0,Miliar Rupiah,0.0
+9,1,20242,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20242,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20242,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20242,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20242,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20242,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20242,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20242,PDRB,7500.0,Miliar Rupiah,0.0
+9,1,20252,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20252,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20252,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20252,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20252,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20252,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20252,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20252,PDRB,7500.0,Miliar Rupiah,0.0
+9,1,20262,PDRB,6800.0,Miliar Rupiah,0.0
+9,2,20262,PDRB,6900.0,Miliar Rupiah,0.0
+9,3,20262,PDRB,7000.0,Miliar Rupiah,0.0
+9,6,20262,PDRB,7100.0,Miliar Rupiah,0.0
+9,7,20262,PDRB,7200.0,Miliar Rupiah,0.0
+9,8,20262,PDRB,7300.0,Miliar Rupiah,0.0
+9,11,20262,PDRB,7400.0,Miliar Rupiah,0.0
+9,17,20262,PDRB,7500.0,Miliar Rupiah,0.0
+10,1,20202,PDRB,7000.0,Miliar Rupiah,
+10,2,20202,PDRB,7100.0,Miliar Rupiah,
+10,3,20202,PDRB,7200.0,Miliar Rupiah,
+10,6,20202,PDRB,7300.0,Miliar Rupiah,
+10,7,20202,PDRB,7400.0,Miliar Rupiah,
+10,8,20202,PDRB,7500.0,Miliar Rupiah,
+10,11,20202,PDRB,7600.0,Miliar Rupiah,
+10,17,20202,PDRB,7700.0,Miliar Rupiah,
+10,1,20212,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20212,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20212,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20212,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20212,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20212,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20212,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20212,PDRB,7700.0,Miliar Rupiah,0.0
+10,1,20222,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20222,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20222,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20222,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20222,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20222,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20222,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20222,PDRB,7700.0,Miliar Rupiah,0.0
+10,1,20232,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20232,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20232,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20232,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20232,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20232,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20232,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20232,PDRB,7700.0,Miliar Rupiah,0.0
+10,1,20242,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20242,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20242,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20242,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20242,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20242,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20242,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20242,PDRB,7700.0,Miliar Rupiah,0.0
+10,1,20252,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20252,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20252,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20252,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20252,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20252,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20252,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20252,PDRB,7700.0,Miliar Rupiah,0.0
+10,1,20262,PDRB,7000.0,Miliar Rupiah,0.0
+10,2,20262,PDRB,7100.0,Miliar Rupiah,0.0
+10,3,20262,PDRB,7200.0,Miliar Rupiah,0.0
+10,6,20262,PDRB,7300.0,Miliar Rupiah,0.0
+10,7,20262,PDRB,7400.0,Miliar Rupiah,0.0
+10,8,20262,PDRB,7500.0,Miliar Rupiah,0.0
+10,11,20262,PDRB,7600.0,Miliar Rupiah,0.0
+10,17,20262,PDRB,7700.0,Miliar Rupiah,0.0
+11,1,20202,PDRB,7200.0,Miliar Rupiah,
+11,2,20202,PDRB,7300.0,Miliar Rupiah,
+11,3,20202,PDRB,7400.0,Miliar Rupiah,
+11,6,20202,PDRB,7500.0,Miliar Rupiah,
+11,7,20202,PDRB,7600.0,Miliar Rupiah,
+11,8,20202,PDRB,7700.0,Miliar Rupiah,
+11,11,20202,PDRB,7800.0,Miliar Rupiah,
+11,17,20202,PDRB,7900.0,Miliar Rupiah,
+11,1,20212,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20212,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20212,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20212,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20212,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20212,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20212,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20212,PDRB,7900.0,Miliar Rupiah,0.0
+11,1,20222,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20222,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20222,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20222,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20222,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20222,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20222,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20222,PDRB,7900.0,Miliar Rupiah,0.0
+11,1,20232,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20232,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20232,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20232,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20232,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20232,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20232,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20232,PDRB,7900.0,Miliar Rupiah,0.0
+11,1,20242,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20242,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20242,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20242,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20242,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20242,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20242,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20242,PDRB,7900.0,Miliar Rupiah,0.0
+11,1,20252,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20252,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20252,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20252,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20252,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20252,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20252,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20252,PDRB,7900.0,Miliar Rupiah,0.0
+11,1,20262,PDRB,7200.0,Miliar Rupiah,0.0
+11,2,20262,PDRB,7300.0,Miliar Rupiah,0.0
+11,3,20262,PDRB,7400.0,Miliar Rupiah,0.0
+11,6,20262,PDRB,7500.0,Miliar Rupiah,0.0
+11,7,20262,PDRB,7600.0,Miliar Rupiah,0.0
+11,8,20262,PDRB,7700.0,Miliar Rupiah,0.0
+11,11,20262,PDRB,7800.0,Miliar Rupiah,0.0
+11,17,20262,PDRB,7900.0,Miliar Rupiah,0.0
+12,1,20202,PDRB,7400.0,Miliar Rupiah,
+12,2,20202,PDRB,7500.0,Miliar Rupiah,
+12,3,20202,PDRB,7600.0,Miliar Rupiah,
+12,6,20202,PDRB,7700.0,Miliar Rupiah,
+12,7,20202,PDRB,7800.0,Miliar Rupiah,
+12,8,20202,PDRB,7900.0,Miliar Rupiah,
+12,11,20202,PDRB,8000.0,Miliar Rupiah,
+12,17,20202,PDRB,8100.0,Miliar Rupiah,
+12,1,20212,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20212,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20212,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20212,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20212,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20212,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20212,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20212,PDRB,8100.0,Miliar Rupiah,0.0
+12,1,20222,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20222,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20222,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20222,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20222,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20222,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20222,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20222,PDRB,8100.0,Miliar Rupiah,0.0
+12,1,20232,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20232,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20232,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20232,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20232,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20232,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20232,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20232,PDRB,8100.0,Miliar Rupiah,0.0
+12,1,20242,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20242,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20242,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20242,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20242,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20242,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20242,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20242,PDRB,8100.0,Miliar Rupiah,0.0
+12,1,20252,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20252,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20252,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20252,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20252,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20252,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20252,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20252,PDRB,8100.0,Miliar Rupiah,0.0
+12,1,20262,PDRB,7400.0,Miliar Rupiah,0.0
+12,2,20262,PDRB,7500.0,Miliar Rupiah,0.0
+12,3,20262,PDRB,7600.0,Miliar Rupiah,0.0
+12,6,20262,PDRB,7700.0,Miliar Rupiah,0.0
+12,7,20262,PDRB,7800.0,Miliar Rupiah,0.0
+12,8,20262,PDRB,7900.0,Miliar Rupiah,0.0
+12,11,20262,PDRB,8000.0,Miliar Rupiah,0.0
+12,17,20262,PDRB,8100.0,Miliar Rupiah,0.0
+13,1,20202,PDRB,7600.0,Miliar Rupiah,
+13,2,20202,PDRB,7700.0,Miliar Rupiah,
+13,3,20202,PDRB,7800.0,Miliar Rupiah,
+13,6,20202,PDRB,7900.0,Miliar Rupiah,
+13,7,20202,PDRB,8000.0,Miliar Rupiah,
+13,8,20202,PDRB,8100.0,Miliar Rupiah,
+13,11,20202,PDRB,8200.0,Miliar Rupiah,
+13,17,20202,PDRB,8300.0,Miliar Rupiah,
+13,1,20212,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20212,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20212,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20212,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20212,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20212,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20212,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20212,PDRB,8300.0,Miliar Rupiah,0.0
+13,1,20222,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20222,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20222,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20222,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20222,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20222,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20222,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20222,PDRB,8300.0,Miliar Rupiah,0.0
+13,1,20232,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20232,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20232,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20232,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20232,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20232,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20232,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20232,PDRB,8300.0,Miliar Rupiah,0.0
+13,1,20242,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20242,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20242,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20242,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20242,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20242,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20242,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20242,PDRB,8300.0,Miliar Rupiah,0.0
+13,1,20252,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20252,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20252,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20252,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20252,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20252,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20252,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20252,PDRB,8300.0,Miliar Rupiah,0.0
+13,1,20262,PDRB,7600.0,Miliar Rupiah,0.0
+13,2,20262,PDRB,7700.0,Miliar Rupiah,0.0
+13,3,20262,PDRB,7800.0,Miliar Rupiah,0.0
+13,6,20262,PDRB,7900.0,Miliar Rupiah,0.0
+13,7,20262,PDRB,8000.0,Miliar Rupiah,0.0
+13,8,20262,PDRB,8100.0,Miliar Rupiah,0.0
+13,11,20262,PDRB,8200.0,Miliar Rupiah,0.0
+13,17,20262,PDRB,8300.0,Miliar Rupiah,0.0
+14,1,20202,PDRB,7800.0,Miliar Rupiah,
+14,2,20202,PDRB,7900.0,Miliar Rupiah,
+14,3,20202,PDRB,8000.0,Miliar Rupiah,
+14,6,20202,PDRB,8100.0,Miliar Rupiah,
+14,7,20202,PDRB,8200.0,Miliar Rupiah,
+14,8,20202,PDRB,8300.0,Miliar Rupiah,
+14,11,20202,PDRB,8400.0,Miliar Rupiah,
+14,17,20202,PDRB,8500.0,Miliar Rupiah,
+14,1,20212,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20212,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20212,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20212,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20212,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20212,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20212,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20212,PDRB,8500.0,Miliar Rupiah,0.0
+14,1,20222,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20222,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20222,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20222,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20222,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20222,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20222,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20222,PDRB,8500.0,Miliar Rupiah,0.0
+14,1,20232,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20232,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20232,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20232,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20232,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20232,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20232,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20232,PDRB,8500.0,Miliar Rupiah,0.0
+14,1,20242,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20242,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20242,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20242,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20242,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20242,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20242,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20242,PDRB,8500.0,Miliar Rupiah,0.0
+14,1,20252,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20252,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20252,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20252,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20252,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20252,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20252,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20252,PDRB,8500.0,Miliar Rupiah,0.0
+14,1,20262,PDRB,7800.0,Miliar Rupiah,0.0
+14,2,20262,PDRB,7900.0,Miliar Rupiah,0.0
+14,3,20262,PDRB,8000.0,Miliar Rupiah,0.0
+14,6,20262,PDRB,8100.0,Miliar Rupiah,0.0
+14,7,20262,PDRB,8200.0,Miliar Rupiah,0.0
+14,8,20262,PDRB,8300.0,Miliar Rupiah,0.0
+14,11,20262,PDRB,8400.0,Miliar Rupiah,0.0
+14,17,20262,PDRB,8500.0,Miliar Rupiah,0.0
+15,1,20202,PDRB,8000.0,Miliar Rupiah,
+15,2,20202,PDRB,8100.0,Miliar Rupiah,
+15,3,20202,PDRB,8200.0,Miliar Rupiah,
+15,6,20202,PDRB,8300.0,Miliar Rupiah,
+15,7,20202,PDRB,8400.0,Miliar Rupiah,
+15,8,20202,PDRB,8500.0,Miliar Rupiah,
+15,11,20202,PDRB,8600.0,Miliar Rupiah,
+15,17,20202,PDRB,8700.0,Miliar Rupiah,
+15,1,20212,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20212,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20212,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20212,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20212,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20212,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20212,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20212,PDRB,8700.0,Miliar Rupiah,0.0
+15,1,20222,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20222,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20222,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20222,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20222,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20222,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20222,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20222,PDRB,8700.0,Miliar Rupiah,0.0
+15,1,20232,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20232,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20232,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20232,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20232,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20232,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20232,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20232,PDRB,8700.0,Miliar Rupiah,0.0
+15,1,20242,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20242,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20242,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20242,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20242,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20242,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20242,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20242,PDRB,8700.0,Miliar Rupiah,0.0
+15,1,20252,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20252,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20252,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20252,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20252,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20252,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20252,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20252,PDRB,8700.0,Miliar Rupiah,0.0
+15,1,20262,PDRB,8000.0,Miliar Rupiah,0.0
+15,2,20262,PDRB,8100.0,Miliar Rupiah,0.0
+15,3,20262,PDRB,8200.0,Miliar Rupiah,0.0
+15,6,20262,PDRB,8300.0,Miliar Rupiah,0.0
+15,7,20262,PDRB,8400.0,Miliar Rupiah,0.0
+15,8,20262,PDRB,8500.0,Miliar Rupiah,0.0
+15,11,20262,PDRB,8600.0,Miliar Rupiah,0.0
+15,17,20262,PDRB,8700.0,Miliar Rupiah,0.0
+16,1,20202,PDRB,8200.0,Miliar Rupiah,
+16,2,20202,PDRB,8300.0,Miliar Rupiah,
+16,3,20202,PDRB,8400.0,Miliar Rupiah,
+16,6,20202,PDRB,8500.0,Miliar Rupiah,
+16,7,20202,PDRB,8600.0,Miliar Rupiah,
+16,8,20202,PDRB,8700.0,Miliar Rupiah,
+16,11,20202,PDRB,8800.0,Miliar Rupiah,
+16,17,20202,PDRB,8900.0,Miliar Rupiah,
+16,1,20212,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20212,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20212,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20212,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20212,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20212,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20212,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20212,PDRB,8900.0,Miliar Rupiah,0.0
+16,1,20222,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20222,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20222,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20222,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20222,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20222,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20222,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20222,PDRB,8900.0,Miliar Rupiah,0.0
+16,1,20232,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20232,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20232,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20232,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20232,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20232,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20232,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20232,PDRB,8900.0,Miliar Rupiah,0.0
+16,1,20242,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20242,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20242,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20242,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20242,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20242,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20242,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20242,PDRB,8900.0,Miliar Rupiah,0.0
+16,1,20252,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20252,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20252,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20252,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20252,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20252,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20252,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20252,PDRB,8900.0,Miliar Rupiah,0.0
+16,1,20262,PDRB,8200.0,Miliar Rupiah,0.0
+16,2,20262,PDRB,8300.0,Miliar Rupiah,0.0
+16,3,20262,PDRB,8400.0,Miliar Rupiah,0.0
+16,6,20262,PDRB,8500.0,Miliar Rupiah,0.0
+16,7,20262,PDRB,8600.0,Miliar Rupiah,0.0
+16,8,20262,PDRB,8700.0,Miliar Rupiah,0.0
+16,11,20262,PDRB,8800.0,Miliar Rupiah,0.0
+16,17,20262,PDRB,8900.0,Miliar Rupiah,0.0
+17,1,20202,PDRB,8400.0,Miliar Rupiah,
+17,2,20202,PDRB,8500.0,Miliar Rupiah,
+17,3,20202,PDRB,8600.0,Miliar Rupiah,
+17,6,20202,PDRB,8700.0,Miliar Rupiah,
+17,7,20202,PDRB,8800.0,Miliar Rupiah,
+17,8,20202,PDRB,8900.0,Miliar Rupiah,
+17,11,20202,PDRB,9000.0,Miliar Rupiah,
+17,17,20202,PDRB,9100.0,Miliar Rupiah,
+17,1,20212,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20212,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20212,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20212,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20212,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20212,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20212,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20212,PDRB,9100.0,Miliar Rupiah,0.0
+17,1,20222,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20222,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20222,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20222,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20222,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20222,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20222,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20222,PDRB,9100.0,Miliar Rupiah,0.0
+17,1,20232,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20232,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20232,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20232,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20232,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20232,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20232,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20232,PDRB,9100.0,Miliar Rupiah,0.0
+17,1,20242,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20242,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20242,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20242,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20242,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20242,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20242,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20242,PDRB,9100.0,Miliar Rupiah,0.0
+17,1,20252,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20252,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20252,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20252,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20252,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20252,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20252,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20252,PDRB,9100.0,Miliar Rupiah,0.0
+17,1,20262,PDRB,8400.0,Miliar Rupiah,0.0
+17,2,20262,PDRB,8500.0,Miliar Rupiah,0.0
+17,3,20262,PDRB,8600.0,Miliar Rupiah,0.0
+17,6,20262,PDRB,8700.0,Miliar Rupiah,0.0
+17,7,20262,PDRB,8800.0,Miliar Rupiah,0.0
+17,8,20262,PDRB,8900.0,Miliar Rupiah,0.0
+17,11,20262,PDRB,9000.0,Miliar Rupiah,0.0
+17,17,20262,PDRB,9100.0,Miliar Rupiah,0.0
+18,1,20202,PDRB,8600.0,Miliar Rupiah,
+18,2,20202,PDRB,8700.0,Miliar Rupiah,
+18,3,20202,PDRB,8800.0,Miliar Rupiah,
+18,6,20202,PDRB,8900.0,Miliar Rupiah,
+18,7,20202,PDRB,9000.0,Miliar Rupiah,
+18,8,20202,PDRB,9100.0,Miliar Rupiah,
+18,11,20202,PDRB,9200.0,Miliar Rupiah,
+18,17,20202,PDRB,9300.0,Miliar Rupiah,
+18,1,20212,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20212,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20212,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20212,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20212,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20212,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20212,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20212,PDRB,9300.0,Miliar Rupiah,0.0
+18,1,20222,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20222,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20222,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20222,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20222,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20222,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20222,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20222,PDRB,9300.0,Miliar Rupiah,0.0
+18,1,20232,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20232,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20232,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20232,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20232,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20232,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20232,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20232,PDRB,9300.0,Miliar Rupiah,0.0
+18,1,20242,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20242,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20242,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20242,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20242,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20242,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20242,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20242,PDRB,9300.0,Miliar Rupiah,0.0
+18,1,20252,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20252,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20252,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20252,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20252,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20252,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20252,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20252,PDRB,9300.0,Miliar Rupiah,0.0
+18,1,20262,PDRB,8600.0,Miliar Rupiah,0.0
+18,2,20262,PDRB,8700.0,Miliar Rupiah,0.0
+18,3,20262,PDRB,8800.0,Miliar Rupiah,0.0
+18,6,20262,PDRB,8900.0,Miliar Rupiah,0.0
+18,7,20262,PDRB,9000.0,Miliar Rupiah,0.0
+18,8,20262,PDRB,9100.0,Miliar Rupiah,0.0
+18,11,20262,PDRB,9200.0,Miliar Rupiah,0.0
+18,17,20262,PDRB,9300.0,Miliar Rupiah,0.0
+19,1,20202,PDRB,8800.0,Miliar Rupiah,
+19,2,20202,PDRB,8900.0,Miliar Rupiah,
+19,3,20202,PDRB,9000.0,Miliar Rupiah,
+19,6,20202,PDRB,9100.0,Miliar Rupiah,
+19,7,20202,PDRB,9200.0,Miliar Rupiah,
+19,8,20202,PDRB,9300.0,Miliar Rupiah,
+19,11,20202,PDRB,9400.0,Miliar Rupiah,
+19,17,20202,PDRB,9500.0,Miliar Rupiah,
+19,1,20212,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20212,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20212,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20212,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20212,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20212,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20212,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20212,PDRB,9500.0,Miliar Rupiah,0.0
+19,1,20222,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20222,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20222,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20222,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20222,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20222,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20222,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20222,PDRB,9500.0,Miliar Rupiah,0.0
+19,1,20232,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20232,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20232,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20232,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20232,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20232,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20232,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20232,PDRB,9500.0,Miliar Rupiah,0.0
+19,1,20242,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20242,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20242,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20242,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20242,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20242,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20242,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20242,PDRB,9500.0,Miliar Rupiah,0.0
+19,1,20252,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20252,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20252,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20252,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20252,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20252,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20252,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20252,PDRB,9500.0,Miliar Rupiah,0.0
+19,1,20262,PDRB,8800.0,Miliar Rupiah,0.0
+19,2,20262,PDRB,8900.0,Miliar Rupiah,0.0
+19,3,20262,PDRB,9000.0,Miliar Rupiah,0.0
+19,6,20262,PDRB,9100.0,Miliar Rupiah,0.0
+19,7,20262,PDRB,9200.0,Miliar Rupiah,0.0
+19,8,20262,PDRB,9300.0,Miliar Rupiah,0.0
+19,11,20262,PDRB,9400.0,Miliar Rupiah,0.0
+19,17,20262,PDRB,9500.0,Miliar Rupiah,0.0
+20,1,20202,PDRB,9000.0,Miliar Rupiah,
+20,2,20202,PDRB,9100.0,Miliar Rupiah,
+20,3,20202,PDRB,9200.0,Miliar Rupiah,
+20,6,20202,PDRB,9300.0,Miliar Rupiah,
+20,7,20202,PDRB,9400.0,Miliar Rupiah,
+20,8,20202,PDRB,9500.0,Miliar Rupiah,
+20,11,20202,PDRB,9600.0,Miliar Rupiah,
+20,17,20202,PDRB,9700.0,Miliar Rupiah,
+20,1,20212,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20212,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20212,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20212,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20212,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20212,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20212,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20212,PDRB,9700.0,Miliar Rupiah,0.0
+20,1,20222,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20222,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20222,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20222,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20222,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20222,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20222,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20222,PDRB,9700.0,Miliar Rupiah,0.0
+20,1,20232,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20232,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20232,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20232,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20232,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20232,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20232,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20232,PDRB,9700.0,Miliar Rupiah,0.0
+20,1,20242,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20242,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20242,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20242,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20242,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20242,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20242,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20242,PDRB,9700.0,Miliar Rupiah,0.0
+20,1,20252,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20252,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20252,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20252,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20252,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20252,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20252,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20252,PDRB,9700.0,Miliar Rupiah,0.0
+20,1,20262,PDRB,9000.0,Miliar Rupiah,0.0
+20,2,20262,PDRB,9100.0,Miliar Rupiah,0.0
+20,3,20262,PDRB,9200.0,Miliar Rupiah,0.0
+20,6,20262,PDRB,9300.0,Miliar Rupiah,0.0
+20,7,20262,PDRB,9400.0,Miliar Rupiah,0.0
+20,8,20262,PDRB,9500.0,Miliar Rupiah,0.0
+20,11,20262,PDRB,9600.0,Miliar Rupiah,0.0
+20,17,20262,PDRB,9700.0,Miliar Rupiah,0.0
+21,1,20202,PDRB,9200.0,Miliar Rupiah,
+21,2,20202,PDRB,9300.0,Miliar Rupiah,
+21,3,20202,PDRB,9400.0,Miliar Rupiah,
+21,6,20202,PDRB,9500.0,Miliar Rupiah,
+21,7,20202,PDRB,9600.0,Miliar Rupiah,
+21,8,20202,PDRB,9700.0,Miliar Rupiah,
+21,11,20202,PDRB,9800.0,Miliar Rupiah,
+21,17,20202,PDRB,9900.0,Miliar Rupiah,
+21,1,20212,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20212,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20212,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20212,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20212,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20212,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20212,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20212,PDRB,9900.0,Miliar Rupiah,0.0
+21,1,20222,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20222,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20222,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20222,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20222,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20222,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20222,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20222,PDRB,9900.0,Miliar Rupiah,0.0
+21,1,20232,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20232,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20232,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20232,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20232,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20232,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20232,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20232,PDRB,9900.0,Miliar Rupiah,0.0
+21,1,20242,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20242,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20242,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20242,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20242,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20242,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20242,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20242,PDRB,9900.0,Miliar Rupiah,0.0
+21,1,20252,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20252,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20252,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20252,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20252,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20252,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20252,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20252,PDRB,9900.0,Miliar Rupiah,0.0
+21,1,20262,PDRB,9200.0,Miliar Rupiah,0.0
+21,2,20262,PDRB,9300.0,Miliar Rupiah,0.0
+21,3,20262,PDRB,9400.0,Miliar Rupiah,0.0
+21,6,20262,PDRB,9500.0,Miliar Rupiah,0.0
+21,7,20262,PDRB,9600.0,Miliar Rupiah,0.0
+21,8,20262,PDRB,9700.0,Miliar Rupiah,0.0
+21,11,20262,PDRB,9800.0,Miliar Rupiah,0.0
+21,17,20262,PDRB,9900.0,Miliar Rupiah,0.0
+22,1,20202,PDRB,9400.0,Miliar Rupiah,
+22,2,20202,PDRB,9500.0,Miliar Rupiah,
+22,3,20202,PDRB,9600.0,Miliar Rupiah,
+22,6,20202,PDRB,9700.0,Miliar Rupiah,
+22,7,20202,PDRB,9800.0,Miliar Rupiah,
+22,8,20202,PDRB,9900.0,Miliar Rupiah,
+22,11,20202,PDRB,10000.0,Miliar Rupiah,
+22,17,20202,PDRB,10100.0,Miliar Rupiah,
+22,1,20212,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20212,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20212,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20212,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20212,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20212,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20212,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20212,PDRB,10100.0,Miliar Rupiah,0.0
+22,1,20222,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20222,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20222,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20222,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20222,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20222,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20222,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20222,PDRB,10100.0,Miliar Rupiah,0.0
+22,1,20232,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20232,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20232,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20232,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20232,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20232,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20232,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20232,PDRB,10100.0,Miliar Rupiah,0.0
+22,1,20242,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20242,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20242,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20242,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20242,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20242,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20242,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20242,PDRB,10100.0,Miliar Rupiah,0.0
+22,1,20252,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20252,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20252,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20252,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20252,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20252,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20252,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20252,PDRB,10100.0,Miliar Rupiah,0.0
+22,1,20262,PDRB,9400.0,Miliar Rupiah,0.0
+22,2,20262,PDRB,9500.0,Miliar Rupiah,0.0
+22,3,20262,PDRB,9600.0,Miliar Rupiah,0.0
+22,6,20262,PDRB,9700.0,Miliar Rupiah,0.0
+22,7,20262,PDRB,9800.0,Miliar Rupiah,0.0
+22,8,20262,PDRB,9900.0,Miliar Rupiah,0.0
+22,11,20262,PDRB,10000.0,Miliar Rupiah,0.0
+22,17,20262,PDRB,10100.0,Miliar Rupiah,0.0
+23,1,20202,PDRB,9600.0,Miliar Rupiah,
+23,2,20202,PDRB,9700.0,Miliar Rupiah,
+23,3,20202,PDRB,9800.0,Miliar Rupiah,
+23,6,20202,PDRB,9900.0,Miliar Rupiah,
+23,7,20202,PDRB,10000.0,Miliar Rupiah,
+23,8,20202,PDRB,10100.0,Miliar Rupiah,
+23,11,20202,PDRB,10200.0,Miliar Rupiah,
+23,17,20202,PDRB,10300.0,Miliar Rupiah,
+23,1,20212,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20212,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20212,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20212,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20212,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20212,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20212,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20212,PDRB,10300.0,Miliar Rupiah,0.0
+23,1,20222,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20222,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20222,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20222,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20222,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20222,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20222,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20222,PDRB,10300.0,Miliar Rupiah,0.0
+23,1,20232,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20232,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20232,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20232,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20232,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20232,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20232,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20232,PDRB,10300.0,Miliar Rupiah,0.0
+23,1,20242,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20242,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20242,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20242,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20242,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20242,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20242,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20242,PDRB,10300.0,Miliar Rupiah,0.0
+23,1,20252,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20252,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20252,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20252,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20252,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20252,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20252,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20252,PDRB,10300.0,Miliar Rupiah,0.0
+23,1,20262,PDRB,9600.0,Miliar Rupiah,0.0
+23,2,20262,PDRB,9700.0,Miliar Rupiah,0.0
+23,3,20262,PDRB,9800.0,Miliar Rupiah,0.0
+23,6,20262,PDRB,9900.0,Miliar Rupiah,0.0
+23,7,20262,PDRB,10000.0,Miliar Rupiah,0.0
+23,8,20262,PDRB,10100.0,Miliar Rupiah,0.0
+23,11,20262,PDRB,10200.0,Miliar Rupiah,0.0
+23,17,20262,PDRB,10300.0,Miliar Rupiah,0.0
+24,1,20202,PDRB,9800.0,Miliar Rupiah,
+24,2,20202,PDRB,9900.0,Miliar Rupiah,
+24,3,20202,PDRB,10000.0,Miliar Rupiah,
+24,6,20202,PDRB,10100.0,Miliar Rupiah,
+24,7,20202,PDRB,10200.0,Miliar Rupiah,
+24,8,20202,PDRB,10300.0,Miliar Rupiah,
+24,11,20202,PDRB,10400.0,Miliar Rupiah,
+24,17,20202,PDRB,10500.0,Miliar Rupiah,
+24,1,20212,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20212,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20212,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20212,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20212,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20212,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20212,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20212,PDRB,10500.0,Miliar Rupiah,0.0
+24,1,20222,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20222,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20222,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20222,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20222,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20222,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20222,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20222,PDRB,10500.0,Miliar Rupiah,0.0
+24,1,20232,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20232,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20232,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20232,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20232,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20232,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20232,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20232,PDRB,10500.0,Miliar Rupiah,0.0
+24,1,20242,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20242,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20242,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20242,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20242,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20242,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20242,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20242,PDRB,10500.0,Miliar Rupiah,0.0
+24,1,20252,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20252,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20252,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20252,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20252,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20252,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20252,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20252,PDRB,10500.0,Miliar Rupiah,0.0
+24,1,20262,PDRB,9800.0,Miliar Rupiah,0.0
+24,2,20262,PDRB,9900.0,Miliar Rupiah,0.0
+24,3,20262,PDRB,10000.0,Miliar Rupiah,0.0
+24,6,20262,PDRB,10100.0,Miliar Rupiah,0.0
+24,7,20262,PDRB,10200.0,Miliar Rupiah,0.0
+24,8,20262,PDRB,10300.0,Miliar Rupiah,0.0
+24,11,20262,PDRB,10400.0,Miliar Rupiah,0.0
+24,17,20262,PDRB,10500.0,Miliar Rupiah,0.0
+25,1,20202,PDRB,10000.0,Miliar Rupiah,
+25,2,20202,PDRB,10100.0,Miliar Rupiah,
+25,3,20202,PDRB,10200.0,Miliar Rupiah,
+25,6,20202,PDRB,10300.0,Miliar Rupiah,
+25,7,20202,PDRB,10400.0,Miliar Rupiah,
+25,8,20202,PDRB,10500.0,Miliar Rupiah,
+25,11,20202,PDRB,10600.0,Miliar Rupiah,
+25,17,20202,PDRB,10700.0,Miliar Rupiah,
+25,1,20212,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20212,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20212,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20212,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20212,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20212,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20212,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20212,PDRB,10700.0,Miliar Rupiah,0.0
+25,1,20222,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20222,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20222,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20222,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20222,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20222,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20222,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20222,PDRB,10700.0,Miliar Rupiah,0.0
+25,1,20232,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20232,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20232,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20232,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20232,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20232,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20232,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20232,PDRB,10700.0,Miliar Rupiah,0.0
+25,1,20242,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20242,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20242,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20242,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20242,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20242,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20242,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20242,PDRB,10700.0,Miliar Rupiah,0.0
+25,1,20252,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20252,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20252,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20252,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20252,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20252,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20252,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20252,PDRB,10700.0,Miliar Rupiah,0.0
+25,1,20262,PDRB,10000.0,Miliar Rupiah,0.0
+25,2,20262,PDRB,10100.0,Miliar Rupiah,0.0
+25,3,20262,PDRB,10200.0,Miliar Rupiah,0.0
+25,6,20262,PDRB,10300.0,Miliar Rupiah,0.0
+25,7,20262,PDRB,10400.0,Miliar Rupiah,0.0
+25,8,20262,PDRB,10500.0,Miliar Rupiah,0.0
+25,11,20262,PDRB,10600.0,Miliar Rupiah,0.0
+25,17,20262,PDRB,10700.0,Miliar Rupiah,0.0
+26,1,20202,PDRB,10200.0,Miliar Rupiah,
+26,2,20202,PDRB,10300.0,Miliar Rupiah,
+26,3,20202,PDRB,10400.0,Miliar Rupiah,
+26,6,20202,PDRB,10500.0,Miliar Rupiah,
+26,7,20202,PDRB,10600.0,Miliar Rupiah,
+26,8,20202,PDRB,10700.0,Miliar Rupiah,
+26,11,20202,PDRB,10800.0,Miliar Rupiah,
+26,17,20202,PDRB,10900.0,Miliar Rupiah,
+26,1,20212,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20212,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20212,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20212,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20212,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20212,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20212,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20212,PDRB,10900.0,Miliar Rupiah,0.0
+26,1,20222,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20222,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20222,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20222,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20222,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20222,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20222,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20222,PDRB,10900.0,Miliar Rupiah,0.0
+26,1,20232,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20232,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20232,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20232,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20232,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20232,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20232,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20232,PDRB,10900.0,Miliar Rupiah,0.0
+26,1,20242,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20242,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20242,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20242,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20242,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20242,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20242,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20242,PDRB,10900.0,Miliar Rupiah,0.0
+26,1,20252,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20252,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20252,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20252,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20252,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20252,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20252,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20252,PDRB,10900.0,Miliar Rupiah,0.0
+26,1,20262,PDRB,10200.0,Miliar Rupiah,0.0
+26,2,20262,PDRB,10300.0,Miliar Rupiah,0.0
+26,3,20262,PDRB,10400.0,Miliar Rupiah,0.0
+26,6,20262,PDRB,10500.0,Miliar Rupiah,0.0
+26,7,20262,PDRB,10600.0,Miliar Rupiah,0.0
+26,8,20262,PDRB,10700.0,Miliar Rupiah,0.0
+26,11,20262,PDRB,10800.0,Miliar Rupiah,0.0
+26,17,20262,PDRB,10900.0,Miliar Rupiah,0.0
+27,1,20202,PDRB,10400.0,Miliar Rupiah,
+27,2,20202,PDRB,10500.0,Miliar Rupiah,
+27,3,20202,PDRB,10600.0,Miliar Rupiah,
+27,6,20202,PDRB,10700.0,Miliar Rupiah,
+27,7,20202,PDRB,10800.0,Miliar Rupiah,
+27,8,20202,PDRB,10900.0,Miliar Rupiah,
+27,11,20202,PDRB,11000.0,Miliar Rupiah,
+27,17,20202,PDRB,11100.0,Miliar Rupiah,
+27,1,20212,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20212,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20212,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20212,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20212,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20212,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20212,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20212,PDRB,11100.0,Miliar Rupiah,0.0
+27,1,20222,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20222,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20222,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20222,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20222,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20222,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20222,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20222,PDRB,11100.0,Miliar Rupiah,0.0
+27,1,20232,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20232,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20232,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20232,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20232,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20232,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20232,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20232,PDRB,11100.0,Miliar Rupiah,0.0
+27,1,20242,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20242,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20242,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20242,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20242,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20242,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20242,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20242,PDRB,11100.0,Miliar Rupiah,0.0
+27,1,20252,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20252,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20252,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20252,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20252,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20252,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20252,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20252,PDRB,11100.0,Miliar Rupiah,0.0
+27,1,20262,PDRB,10400.0,Miliar Rupiah,0.0
+27,2,20262,PDRB,10500.0,Miliar Rupiah,0.0
+27,3,20262,PDRB,10600.0,Miliar Rupiah,0.0
+27,6,20262,PDRB,10700.0,Miliar Rupiah,0.0
+27,7,20262,PDRB,10800.0,Miliar Rupiah,0.0
+27,8,20262,PDRB,10900.0,Miliar Rupiah,0.0
+27,11,20262,PDRB,11000.0,Miliar Rupiah,0.0
+27,17,20262,PDRB,11100.0,Miliar Rupiah,0.0
+28,1,20202,PDRB,10600.0,Miliar Rupiah,
+28,2,20202,PDRB,10700.0,Miliar Rupiah,
+28,3,20202,PDRB,10800.0,Miliar Rupiah,
+28,6,20202,PDRB,10900.0,Miliar Rupiah,
+28,7,20202,PDRB,11000.0,Miliar Rupiah,
+28,8,20202,PDRB,11100.0,Miliar Rupiah,
+28,11,20202,PDRB,11200.0,Miliar Rupiah,
+28,17,20202,PDRB,11300.0,Miliar Rupiah,
+28,1,20212,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20212,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20212,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20212,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20212,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20212,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20212,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20212,PDRB,11300.0,Miliar Rupiah,0.0
+28,1,20222,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20222,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20222,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20222,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20222,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20222,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20222,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20222,PDRB,11300.0,Miliar Rupiah,0.0
+28,1,20232,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20232,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20232,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20232,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20232,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20232,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20232,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20232,PDRB,11300.0,Miliar Rupiah,0.0
+28,1,20242,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20242,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20242,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20242,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20242,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20242,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20242,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20242,PDRB,11300.0,Miliar Rupiah,0.0
+28,1,20252,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20252,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20252,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20252,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20252,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20252,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20252,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20252,PDRB,11300.0,Miliar Rupiah,0.0
+28,1,20262,PDRB,10600.0,Miliar Rupiah,0.0
+28,2,20262,PDRB,10700.0,Miliar Rupiah,0.0
+28,3,20262,PDRB,10800.0,Miliar Rupiah,0.0
+28,6,20262,PDRB,10900.0,Miliar Rupiah,0.0
+28,7,20262,PDRB,11000.0,Miliar Rupiah,0.0
+28,8,20262,PDRB,11100.0,Miliar Rupiah,0.0
+28,11,20262,PDRB,11200.0,Miliar Rupiah,0.0
+28,17,20262,PDRB,11300.0,Miliar Rupiah,0.0
+29,1,20202,PDRB,10800.0,Miliar Rupiah,
+29,2,20202,PDRB,10900.0,Miliar Rupiah,
+29,3,20202,PDRB,11000.0,Miliar Rupiah,
+29,6,20202,PDRB,11100.0,Miliar Rupiah,
+29,7,20202,PDRB,11200.0,Miliar Rupiah,
+29,8,20202,PDRB,11300.0,Miliar Rupiah,
+29,11,20202,PDRB,11400.0,Miliar Rupiah,
+29,17,20202,PDRB,11500.0,Miliar Rupiah,
+29,1,20212,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20212,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20212,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20212,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20212,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20212,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20212,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20212,PDRB,11500.0,Miliar Rupiah,0.0
+29,1,20222,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20222,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20222,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20222,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20222,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20222,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20222,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20222,PDRB,11500.0,Miliar Rupiah,0.0
+29,1,20232,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20232,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20232,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20232,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20232,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20232,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20232,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20232,PDRB,11500.0,Miliar Rupiah,0.0
+29,1,20242,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20242,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20242,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20242,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20242,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20242,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20242,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20242,PDRB,11500.0,Miliar Rupiah,0.0
+29,1,20252,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20252,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20252,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20252,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20252,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20252,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20252,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20252,PDRB,11500.0,Miliar Rupiah,0.0
+29,1,20262,PDRB,10800.0,Miliar Rupiah,0.0
+29,2,20262,PDRB,10900.0,Miliar Rupiah,0.0
+29,3,20262,PDRB,11000.0,Miliar Rupiah,0.0
+29,6,20262,PDRB,11100.0,Miliar Rupiah,0.0
+29,7,20262,PDRB,11200.0,Miliar Rupiah,0.0
+29,8,20262,PDRB,11300.0,Miliar Rupiah,0.0
+29,11,20262,PDRB,11400.0,Miliar Rupiah,0.0
+29,17,20262,PDRB,11500.0,Miliar Rupiah,0.0
+30,1,20202,PDRB,11000.0,Miliar Rupiah,
+30,2,20202,PDRB,11100.0,Miliar Rupiah,
+30,3,20202,PDRB,11200.0,Miliar Rupiah,
+30,6,20202,PDRB,11300.0,Miliar Rupiah,
+30,7,20202,PDRB,11400.0,Miliar Rupiah,
+30,8,20202,PDRB,11500.0,Miliar Rupiah,
+30,11,20202,PDRB,11600.0,Miliar Rupiah,
+30,17,20202,PDRB,11700.0,Miliar Rupiah,
+30,1,20212,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20212,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20212,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20212,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20212,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20212,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20212,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20212,PDRB,11700.0,Miliar Rupiah,0.0
+30,1,20222,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20222,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20222,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20222,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20222,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20222,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20222,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20222,PDRB,11700.0,Miliar Rupiah,0.0
+30,1,20232,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20232,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20232,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20232,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20232,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20232,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20232,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20232,PDRB,11700.0,Miliar Rupiah,0.0
+30,1,20242,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20242,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20242,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20242,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20242,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20242,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20242,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20242,PDRB,11700.0,Miliar Rupiah,0.0
+30,1,20252,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20252,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20252,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20252,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20252,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20252,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20252,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20252,PDRB,11700.0,Miliar Rupiah,0.0
+30,1,20262,PDRB,11000.0,Miliar Rupiah,0.0
+30,2,20262,PDRB,11100.0,Miliar Rupiah,0.0
+30,3,20262,PDRB,11200.0,Miliar Rupiah,0.0
+30,6,20262,PDRB,11300.0,Miliar Rupiah,0.0
+30,7,20262,PDRB,11400.0,Miliar Rupiah,0.0
+30,8,20262,PDRB,11500.0,Miliar Rupiah,0.0
+30,11,20262,PDRB,11600.0,Miliar Rupiah,0.0
+30,17,20262,PDRB,11700.0,Miliar Rupiah,0.0
+31,1,20202,PDRB,11200.0,Miliar Rupiah,
+31,2,20202,PDRB,11300.0,Miliar Rupiah,
+31,3,20202,PDRB,11400.0,Miliar Rupiah,
+31,6,20202,PDRB,11500.0,Miliar Rupiah,
+31,7,20202,PDRB,11600.0,Miliar Rupiah,
+31,8,20202,PDRB,11700.0,Miliar Rupiah,
+31,11,20202,PDRB,11800.0,Miliar Rupiah,
+31,17,20202,PDRB,11900.0,Miliar Rupiah,
+31,1,20212,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20212,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20212,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20212,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20212,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20212,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20212,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20212,PDRB,11900.0,Miliar Rupiah,0.0
+31,1,20222,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20222,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20222,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20222,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20222,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20222,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20222,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20222,PDRB,11900.0,Miliar Rupiah,0.0
+31,1,20232,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20232,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20232,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20232,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20232,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20232,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20232,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20232,PDRB,11900.0,Miliar Rupiah,0.0
+31,1,20242,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20242,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20242,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20242,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20242,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20242,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20242,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20242,PDRB,11900.0,Miliar Rupiah,0.0
+31,1,20252,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20252,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20252,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20252,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20252,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20252,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20252,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20252,PDRB,11900.0,Miliar Rupiah,0.0
+31,1,20262,PDRB,11200.0,Miliar Rupiah,0.0
+31,2,20262,PDRB,11300.0,Miliar Rupiah,0.0
+31,3,20262,PDRB,11400.0,Miliar Rupiah,0.0
+31,6,20262,PDRB,11500.0,Miliar Rupiah,0.0
+31,7,20262,PDRB,11600.0,Miliar Rupiah,0.0
+31,8,20262,PDRB,11700.0,Miliar Rupiah,0.0
+31,11,20262,PDRB,11800.0,Miliar Rupiah,0.0
+31,17,20262,PDRB,11900.0,Miliar Rupiah,0.0
+32,1,20202,PDRB,11400.0,Miliar Rupiah,
+32,2,20202,PDRB,11500.0,Miliar Rupiah,
+32,3,20202,PDRB,11600.0,Miliar Rupiah,
+32,6,20202,PDRB,11700.0,Miliar Rupiah,
+32,7,20202,PDRB,11800.0,Miliar Rupiah,
+32,8,20202,PDRB,11900.0,Miliar Rupiah,
+32,11,20202,PDRB,12000.0,Miliar Rupiah,
+32,17,20202,PDRB,12100.0,Miliar Rupiah,
+32,1,20212,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20212,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20212,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20212,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20212,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20212,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20212,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20212,PDRB,12100.0,Miliar Rupiah,0.0
+32,1,20222,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20222,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20222,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20222,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20222,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20222,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20222,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20222,PDRB,12100.0,Miliar Rupiah,0.0
+32,1,20232,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20232,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20232,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20232,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20232,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20232,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20232,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20232,PDRB,12100.0,Miliar Rupiah,0.0
+32,1,20242,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20242,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20242,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20242,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20242,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20242,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20242,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20242,PDRB,12100.0,Miliar Rupiah,0.0
+32,1,20252,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20252,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20252,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20252,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20252,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20252,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20252,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20252,PDRB,12100.0,Miliar Rupiah,0.0
+32,1,20262,PDRB,11400.0,Miliar Rupiah,0.0
+32,2,20262,PDRB,11500.0,Miliar Rupiah,0.0
+32,3,20262,PDRB,11600.0,Miliar Rupiah,0.0
+32,6,20262,PDRB,11700.0,Miliar Rupiah,0.0
+32,7,20262,PDRB,11800.0,Miliar Rupiah,0.0
+32,8,20262,PDRB,11900.0,Miliar Rupiah,0.0
+32,11,20262,PDRB,12000.0,Miliar Rupiah,0.0
+32,17,20262,PDRB,12100.0,Miliar Rupiah,0.0
+33,1,20202,PDRB,11600.0,Miliar Rupiah,
+33,2,20202,PDRB,11700.0,Miliar Rupiah,
+33,3,20202,PDRB,11800.0,Miliar Rupiah,
+33,6,20202,PDRB,11900.0,Miliar Rupiah,
+33,7,20202,PDRB,12000.0,Miliar Rupiah,
+33,8,20202,PDRB,12100.0,Miliar Rupiah,
+33,11,20202,PDRB,12200.0,Miliar Rupiah,
+33,17,20202,PDRB,12300.0,Miliar Rupiah,
+33,1,20212,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20212,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20212,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20212,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20212,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20212,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20212,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20212,PDRB,12300.0,Miliar Rupiah,0.0
+33,1,20222,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20222,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20222,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20222,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20222,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20222,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20222,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20222,PDRB,12300.0,Miliar Rupiah,0.0
+33,1,20232,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20232,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20232,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20232,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20232,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20232,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20232,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20232,PDRB,12300.0,Miliar Rupiah,0.0
+33,1,20242,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20242,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20242,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20242,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20242,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20242,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20242,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20242,PDRB,12300.0,Miliar Rupiah,0.0
+33,1,20252,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20252,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20252,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20252,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20252,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20252,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20252,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20252,PDRB,12300.0,Miliar Rupiah,0.0
+33,1,20262,PDRB,11600.0,Miliar Rupiah,0.0
+33,2,20262,PDRB,11700.0,Miliar Rupiah,0.0
+33,3,20262,PDRB,11800.0,Miliar Rupiah,0.0
+33,6,20262,PDRB,11900.0,Miliar Rupiah,0.0
+33,7,20262,PDRB,12000.0,Miliar Rupiah,0.0
+33,8,20262,PDRB,12100.0,Miliar Rupiah,0.0
+33,11,20262,PDRB,12200.0,Miliar Rupiah,0.0
+33,17,20262,PDRB,12300.0,Miliar Rupiah,0.0
+34,1,20202,PDRB,11800.0,Miliar Rupiah,
+34,2,20202,PDRB,11900.0,Miliar Rupiah,
+34,3,20202,PDRB,12000.0,Miliar Rupiah,
+34,6,20202,PDRB,12100.0,Miliar Rupiah,
+34,7,20202,PDRB,12200.0,Miliar Rupiah,
+34,8,20202,PDRB,12300.0,Miliar Rupiah,
+34,11,20202,PDRB,12400.0,Miliar Rupiah,
+34,17,20202,PDRB,12500.0,Miliar Rupiah,
+34,1,20212,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20212,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20212,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20212,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20212,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20212,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20212,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20212,PDRB,12500.0,Miliar Rupiah,0.0
+34,1,20222,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20222,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20222,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20222,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20222,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20222,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20222,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20222,PDRB,12500.0,Miliar Rupiah,0.0
+34,1,20232,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20232,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20232,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20232,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20232,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20232,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20232,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20232,PDRB,12500.0,Miliar Rupiah,0.0
+34,1,20242,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20242,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20242,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20242,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20242,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20242,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20242,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20242,PDRB,12500.0,Miliar Rupiah,0.0
+34,1,20252,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20252,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20252,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20252,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20252,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20252,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20252,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20252,PDRB,12500.0,Miliar Rupiah,0.0
+34,1,20262,PDRB,11800.0,Miliar Rupiah,0.0
+34,2,20262,PDRB,11900.0,Miliar Rupiah,0.0
+34,3,20262,PDRB,12000.0,Miliar Rupiah,0.0
+34,6,20262,PDRB,12100.0,Miliar Rupiah,0.0
+34,7,20262,PDRB,12200.0,Miliar Rupiah,0.0
+34,8,20262,PDRB,12300.0,Miliar Rupiah,0.0
+34,11,20262,PDRB,12400.0,Miliar Rupiah,0.0
+34,17,20262,PDRB,12500.0,Miliar Rupiah,0.0
+35,1,20202,PDRB,12000.0,Miliar Rupiah,
+35,2,20202,PDRB,12100.0,Miliar Rupiah,
+35,3,20202,PDRB,12200.0,Miliar Rupiah,
+35,6,20202,PDRB,12300.0,Miliar Rupiah,
+35,7,20202,PDRB,12400.0,Miliar Rupiah,
+35,8,20202,PDRB,12500.0,Miliar Rupiah,
+35,11,20202,PDRB,12600.0,Miliar Rupiah,
+35,17,20202,PDRB,12700.0,Miliar Rupiah,
+35,1,20212,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20212,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20212,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20212,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20212,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20212,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20212,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20212,PDRB,12700.0,Miliar Rupiah,0.0
+35,1,20222,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20222,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20222,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20222,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20222,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20222,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20222,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20222,PDRB,12700.0,Miliar Rupiah,0.0
+35,1,20232,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20232,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20232,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20232,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20232,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20232,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20232,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20232,PDRB,12700.0,Miliar Rupiah,0.0
+35,1,20242,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20242,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20242,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20242,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20242,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20242,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20242,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20242,PDRB,12700.0,Miliar Rupiah,0.0
+35,1,20252,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20252,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20252,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20252,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20252,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20252,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20252,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20252,PDRB,12700.0,Miliar Rupiah,0.0
+35,1,20262,PDRB,12000.0,Miliar Rupiah,0.0
+35,2,20262,PDRB,12100.0,Miliar Rupiah,0.0
+35,3,20262,PDRB,12200.0,Miliar Rupiah,0.0
+35,6,20262,PDRB,12300.0,Miliar Rupiah,0.0
+35,7,20262,PDRB,12400.0,Miliar Rupiah,0.0
+35,8,20262,PDRB,12500.0,Miliar Rupiah,0.0
+35,11,20262,PDRB,12600.0,Miliar Rupiah,0.0
+35,17,20262,PDRB,12700.0,Miliar Rupiah,0.0
+36,1,20202,PDRB,12200.0,Miliar Rupiah,
+36,2,20202,PDRB,12300.0,Miliar Rupiah,
+36,3,20202,PDRB,12400.0,Miliar Rupiah,
+36,6,20202,PDRB,12500.0,Miliar Rupiah,
+36,7,20202,PDRB,12600.0,Miliar Rupiah,
+36,8,20202,PDRB,12700.0,Miliar Rupiah,
+36,11,20202,PDRB,12800.0,Miliar Rupiah,
+36,17,20202,PDRB,12900.0,Miliar Rupiah,
+36,1,20212,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20212,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20212,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20212,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20212,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20212,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20212,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20212,PDRB,12900.0,Miliar Rupiah,0.0
+36,1,20222,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20222,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20222,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20222,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20222,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20222,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20222,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20222,PDRB,12900.0,Miliar Rupiah,0.0
+36,1,20232,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20232,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20232,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20232,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20232,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20232,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20232,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20232,PDRB,12900.0,Miliar Rupiah,0.0
+36,1,20242,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20242,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20242,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20242,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20242,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20242,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20242,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20242,PDRB,12900.0,Miliar Rupiah,0.0
+36,1,20252,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20252,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20252,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20252,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20252,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20252,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20252,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20252,PDRB,12900.0,Miliar Rupiah,0.0
+36,1,20262,PDRB,12200.0,Miliar Rupiah,0.0
+36,2,20262,PDRB,12300.0,Miliar Rupiah,0.0
+36,3,20262,PDRB,12400.0,Miliar Rupiah,0.0
+36,6,20262,PDRB,12500.0,Miliar Rupiah,0.0
+36,7,20262,PDRB,12600.0,Miliar Rupiah,0.0
+36,8,20262,PDRB,12700.0,Miliar Rupiah,0.0
+36,11,20262,PDRB,12800.0,Miliar Rupiah,0.0
+36,17,20262,PDRB,12900.0,Miliar Rupiah,0.0
+37,1,20202,PDRB,12400.0,Miliar Rupiah,
+37,2,20202,PDRB,12500.0,Miliar Rupiah,
+37,3,20202,PDRB,12600.0,Miliar Rupiah,
+37,6,20202,PDRB,12700.0,Miliar Rupiah,
+37,7,20202,PDRB,12800.0,Miliar Rupiah,
+37,8,20202,PDRB,12900.0,Miliar Rupiah,
+37,11,20202,PDRB,13000.0,Miliar Rupiah,
+37,17,20202,PDRB,13100.0,Miliar Rupiah,
+37,1,20212,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20212,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20212,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20212,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20212,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20212,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20212,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20212,PDRB,13100.0,Miliar Rupiah,0.0
+37,1,20222,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20222,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20222,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20222,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20222,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20222,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20222,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20222,PDRB,13100.0,Miliar Rupiah,0.0
+37,1,20232,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20232,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20232,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20232,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20232,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20232,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20232,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20232,PDRB,13100.0,Miliar Rupiah,0.0
+37,1,20242,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20242,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20242,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20242,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20242,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20242,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20242,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20242,PDRB,13100.0,Miliar Rupiah,0.0
+37,1,20252,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20252,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20252,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20252,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20252,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20252,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20252,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20252,PDRB,13100.0,Miliar Rupiah,0.0
+37,1,20262,PDRB,12400.0,Miliar Rupiah,0.0
+37,2,20262,PDRB,12500.0,Miliar Rupiah,0.0
+37,3,20262,PDRB,12600.0,Miliar Rupiah,0.0
+37,6,20262,PDRB,12700.0,Miliar Rupiah,0.0
+37,7,20262,PDRB,12800.0,Miliar Rupiah,0.0
+37,8,20262,PDRB,12900.0,Miliar Rupiah,0.0
+37,11,20262,PDRB,13000.0,Miliar Rupiah,0.0
+37,17,20262,PDRB,13100.0,Miliar Rupiah,0.0
+38,1,20202,PDRB,12600.0,Miliar Rupiah,
+38,2,20202,PDRB,12700.0,Miliar Rupiah,
+38,3,20202,PDRB,12800.0,Miliar Rupiah,
+38,6,20202,PDRB,12900.0,Miliar Rupiah,
+38,7,20202,PDRB,13000.0,Miliar Rupiah,
+38,8,20202,PDRB,13100.0,Miliar Rupiah,
+38,11,20202,PDRB,13200.0,Miliar Rupiah,
+38,17,20202,PDRB,13300.0,Miliar Rupiah,
+38,1,20212,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20212,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20212,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20212,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20212,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20212,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20212,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20212,PDRB,13300.0,Miliar Rupiah,0.0
+38,1,20222,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20222,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20222,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20222,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20222,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20222,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20222,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20222,PDRB,13300.0,Miliar Rupiah,0.0
+38,1,20232,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20232,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20232,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20232,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20232,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20232,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20232,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20232,PDRB,13300.0,Miliar Rupiah,0.0
+38,1,20242,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20242,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20242,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20242,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20242,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20242,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20242,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20242,PDRB,13300.0,Miliar Rupiah,0.0
+38,1,20252,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20252,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20252,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20252,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20252,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20252,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20252,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20252,PDRB,13300.0,Miliar Rupiah,0.0
+38,1,20262,PDRB,12600.0,Miliar Rupiah,0.0
+38,2,20262,PDRB,12700.0,Miliar Rupiah,0.0
+38,3,20262,PDRB,12800.0,Miliar Rupiah,0.0
+38,6,20262,PDRB,12900.0,Miliar Rupiah,0.0
+38,7,20262,PDRB,13000.0,Miliar Rupiah,0.0
+38,8,20262,PDRB,13100.0,Miliar Rupiah,0.0
+38,11,20262,PDRB,13200.0,Miliar Rupiah,0.0
+38,17,20262,PDRB,13300.0,Miliar Rupiah,0.0
+1,0,20202,TPT,3.2,Persen,
+1,0,20212,TPT,3.2,Persen,-100.0
+1,0,20222,TPT,3.2,Persen,-100.0
+1,0,20232,TPT,3.2,Persen,-100.0
+1,0,20242,TPT,3.2,Persen,-100.0
+1,0,20252,TPT,3.2,Persen,-100.0
+1,0,20262,TPT,3.2,Persen,-100.0
+2,0,20202,TPT,3.4,Persen,
+2,0,20212,TPT,3.4,Persen,-100.0
+2,0,20222,TPT,3.4,Persen,-100.0
+2,0,20232,TPT,3.4,Persen,-100.0
+2,0,20242,TPT,3.4,Persen,-100.0
+2,0,20252,TPT,3.4,Persen,-100.0
+2,0,20262,TPT,3.4,Persen,-100.0
+3,0,20202,TPT,3.6,Persen,
+3,0,20212,TPT,3.6,Persen,-100.0
+3,0,20222,TPT,3.6,Persen,-100.0
+3,0,20232,TPT,3.6,Persen,-100.0
+3,0,20242,TPT,3.6,Persen,-100.0
+3,0,20252,TPT,3.6,Persen,-100.0
+3,0,20262,TPT,3.6,Persen,-100.0
+4,0,20202,TPT,3.8,Persen,
+4,0,20212,TPT,3.8,Persen,-100.0
+4,0,20222,TPT,3.8,Persen,-100.0
+4,0,20232,TPT,3.8,Persen,-100.0
+4,0,20242,TPT,3.8,Persen,-100.0
+4,0,20252,TPT,3.8,Persen,-100.0
+4,0,20262,TPT,3.8,Persen,-100.0
+5,0,20202,TPT,4.0,Persen,
+5,0,20212,TPT,4.0,Persen,-100.0
+5,0,20222,TPT,4.0,Persen,-100.0
+5,0,20232,TPT,4.0,Persen,-100.0
+5,0,20242,TPT,4.0,Persen,-100.0
+5,0,20252,TPT,4.0,Persen,-100.0
+5,0,20262,TPT,4.0,Persen,-100.0
+6,0,20202,TPT,4.2,Persen,
+6,0,20212,TPT,4.2,Persen,-100.0
+6,0,20222,TPT,4.2,Persen,-100.0
+6,0,20232,TPT,4.2,Persen,-100.0
+6,0,20242,TPT,4.2,Persen,-100.0
+6,0,20252,TPT,4.2,Persen,-100.0
+6,0,20262,TPT,4.2,Persen,-100.0
+7,0,20202,TPT,4.4,Persen,
+7,0,20212,TPT,4.4,Persen,-100.0
+7,0,20222,TPT,4.4,Persen,-100.0
+7,0,20232,TPT,4.4,Persen,-100.0
+7,0,20242,TPT,4.4,Persen,-100.0
+7,0,20252,TPT,4.4,Persen,-100.0
+7,0,20262,TPT,4.4,Persen,-100.0
+8,0,20202,TPT,4.6,Persen,
+8,0,20212,TPT,4.6,Persen,-100.0
+8,0,20222,TPT,4.6,Persen,-100.0
+8,0,20232,TPT,4.6,Persen,-100.0
+8,0,20242,TPT,4.6,Persen,-100.0
+8,0,20252,TPT,4.6,Persen,-100.0
+8,0,20262,TPT,4.6,Persen,-100.0
+9,0,20202,TPT,4.8,Persen,
+9,0,20212,TPT,4.8,Persen,-100.0
+9,0,20222,TPT,4.8,Persen,-100.0
+9,0,20232,TPT,4.8,Persen,-100.0
+9,0,20242,TPT,4.8,Persen,-100.0
+9,0,20252,TPT,4.8,Persen,-100.0
+9,0,20262,TPT,4.8,Persen,-100.0
+10,0,20202,TPT,5.0,Persen,
+10,0,20212,TPT,5.0,Persen,-100.0
+10,0,20222,TPT,5.0,Persen,-100.0
+10,0,20232,TPT,5.0,Persen,-100.0
+10,0,20242,TPT,5.0,Persen,-100.0
+10,0,20252,TPT,5.0,Persen,-100.0
+10,0,20262,TPT,5.0,Persen,-100.0
+11,0,20202,TPT,5.2,Persen,
+11,0,20212,TPT,5.2,Persen,-100.0
+11,0,20222,TPT,5.2,Persen,-100.0
+11,0,20232,TPT,5.2,Persen,-100.0
+11,0,20242,TPT,5.2,Persen,-100.0
+11,0,20252,TPT,5.2,Persen,-100.0
+11,0,20262,TPT,5.2,Persen,-100.0
+12,0,20202,TPT,5.4,Persen,
+12,0,20212,TPT,5.4,Persen,-100.0
+12,0,20222,TPT,5.4,Persen,-100.0
+12,0,20232,TPT,5.4,Persen,-100.0
+12,0,20242,TPT,5.4,Persen,-100.0
+12,0,20252,TPT,5.4,Persen,-100.0
+12,0,20262,TPT,5.4,Persen,-100.0
+13,0,20202,TPT,5.6,Persen,
+13,0,20212,TPT,5.6,Persen,-100.0
+13,0,20222,TPT,5.6,Persen,-100.0
+13,0,20232,TPT,5.6,Persen,-100.0
+13,0,20242,TPT,5.6,Persen,-100.0
+13,0,20252,TPT,5.6,Persen,-100.0
+13,0,20262,TPT,5.6,Persen,-100.0
+14,0,20202,TPT,5.8,Persen,
+14,0,20212,TPT,5.8,Persen,-100.0
+14,0,20222,TPT,5.8,Persen,-100.0
+14,0,20232,TPT,5.8,Persen,-100.0
+14,0,20242,TPT,5.8,Persen,-100.0
+14,0,20252,TPT,5.8,Persen,-100.0
+14,0,20262,TPT,5.8,Persen,-100.0
+15,0,20202,TPT,6.0,Persen,
+15,0,20212,TPT,6.0,Persen,-100.0
+15,0,20222,TPT,6.0,Persen,-100.0
+15,0,20232,TPT,6.0,Persen,-100.0
+15,0,20242,TPT,6.0,Persen,-100.0
+15,0,20252,TPT,6.0,Persen,-100.0
+15,0,20262,TPT,6.0,Persen,-100.0
+16,0,20202,TPT,6.2,Persen,
+16,0,20212,TPT,6.2,Persen,-100.0
+16,0,20222,TPT,6.2,Persen,-100.0
+16,0,20232,TPT,6.2,Persen,-100.0
+16,0,20242,TPT,6.2,Persen,-100.0
+16,0,20252,TPT,6.2,Persen,-100.0
+16,0,20262,TPT,6.2,Persen,-100.0
+17,0,20202,TPT,6.4,Persen,
+17,0,20212,TPT,6.4,Persen,-100.0
+17,0,20222,TPT,6.4,Persen,-100.0
+17,0,20232,TPT,6.4,Persen,-100.0
+17,0,20242,TPT,6.4,Persen,-100.0
+17,0,20252,TPT,6.4,Persen,-100.0
+17,0,20262,TPT,6.4,Persen,-100.0
+18,0,20202,TPT,6.6,Persen,
+18,0,20212,TPT,6.6,Persen,-100.0
+18,0,20222,TPT,6.6,Persen,-100.0
+18,0,20232,TPT,6.6,Persen,-100.0
+18,0,20242,TPT,6.6,Persen,-100.0
+18,0,20252,TPT,6.6,Persen,-100.0
+18,0,20262,TPT,6.6,Persen,-100.0
+19,0,20202,TPT,6.8,Persen,
+19,0,20212,TPT,6.8,Persen,-100.0
+19,0,20222,TPT,6.8,Persen,-100.0
+19,0,20232,TPT,6.8,Persen,-100.0
+19,0,20242,TPT,6.8,Persen,-100.0
+19,0,20252,TPT,6.8,Persen,-100.0
+19,0,20262,TPT,6.8,Persen,-100.0
+20,0,20202,TPT,7.0,Persen,
+20,0,20212,TPT,7.0,Persen,-100.0
+20,0,20222,TPT,7.0,Persen,-100.0
+20,0,20232,TPT,7.0,Persen,-100.0
+20,0,20242,TPT,7.0,Persen,-100.0
+20,0,20252,TPT,7.0,Persen,-100.0
+20,0,20262,TPT,7.0,Persen,-100.0
+21,0,20202,TPT,7.2,Persen,
+21,0,20212,TPT,7.2,Persen,-100.0
+21,0,20222,TPT,7.2,Persen,-100.0
+21,0,20232,TPT,7.2,Persen,-100.0
+21,0,20242,TPT,7.2,Persen,-100.0
+21,0,20252,TPT,7.2,Persen,-100.0
+21,0,20262,TPT,7.2,Persen,-100.0
+22,0,20202,TPT,7.4,Persen,
+22,0,20212,TPT,7.4,Persen,-100.0
+22,0,20222,TPT,7.4,Persen,-100.0
+22,0,20232,TPT,7.4,Persen,-100.0
+22,0,20242,TPT,7.4,Persen,-100.0
+22,0,20252,TPT,7.4,Persen,-100.0
+22,0,20262,TPT,7.4,Persen,-100.0
+23,0,20202,TPT,7.6,Persen,
+23,0,20212,TPT,7.6,Persen,-100.0
+23,0,20222,TPT,7.6,Persen,-100.0
+23,0,20232,TPT,7.6,Persen,-100.0
+23,0,20242,TPT,7.6,Persen,-100.0
+23,0,20252,TPT,7.6,Persen,-100.0
+23,0,20262,TPT,7.6,Persen,-100.0
+24,0,20202,TPT,7.8,Persen,
+24,0,20212,TPT,7.8,Persen,-100.0
+24,0,20222,TPT,7.8,Persen,-100.0
+24,0,20232,TPT,7.8,Persen,-100.0
+24,0,20242,TPT,7.8,Persen,-100.0
+24,0,20252,TPT,7.8,Persen,-100.0
+24,0,20262,TPT,7.8,Persen,-100.0
+25,0,20202,TPT,8.0,Persen,
+25,0,20212,TPT,8.0,Persen,-100.0
+25,0,20222,TPT,8.0,Persen,-100.0
+25,0,20232,TPT,8.0,Persen,-100.0
+25,0,20242,TPT,8.0,Persen,-100.0
+25,0,20252,TPT,8.0,Persen,-100.0
+25,0,20262,TPT,8.0,Persen,-100.0
+26,0,20202,TPT,8.2,Persen,
+26,0,20212,TPT,8.2,Persen,-100.0
+26,0,20222,TPT,8.2,Persen,-100.0
+26,0,20232,TPT,8.2,Persen,-100.0
+26,0,20242,TPT,8.2,Persen,-100.0
+26,0,20252,TPT,8.2,Persen,-100.0
+26,0,20262,TPT,8.2,Persen,-100.0
+27,0,20202,TPT,8.4,Persen,
+27,0,20212,TPT,8.4,Persen,-100.0
+27,0,20222,TPT,8.4,Persen,-100.0
+27,0,20232,TPT,8.4,Persen,-100.0
+27,0,20242,TPT,8.4,Persen,-100.0
+27,0,20252,TPT,8.4,Persen,-100.0
+27,0,20262,TPT,8.4,Persen,-100.0
+28,0,20202,TPT,8.6,Persen,
+28,0,20212,TPT,8.6,Persen,-100.0
+28,0,20222,TPT,8.6,Persen,-100.0
+28,0,20232,TPT,8.6,Persen,-100.0
+28,0,20242,TPT,8.6,Persen,-100.0
+28,0,20252,TPT,8.6,Persen,-100.0
+28,0,20262,TPT,8.6,Persen,-100.0
+29,0,20202,TPT,8.8,Persen,
+29,0,20212,TPT,8.8,Persen,-100.0
+29,0,20222,TPT,8.8,Persen,-100.0
+29,0,20232,TPT,8.8,Persen,-100.0
+29,0,20242,TPT,8.8,Persen,-100.0
+29,0,20252,TPT,8.8,Persen,-100.0
+29,0,20262,TPT,8.8,Persen,-100.0
+30,0,20202,TPT,9.0,Persen,
+30,0,20212,TPT,9.0,Persen,-100.0
+30,0,20222,TPT,9.0,Persen,-100.0
+30,0,20232,TPT,9.0,Persen,-100.0
+30,0,20242,TPT,9.0,Persen,-100.0
+30,0,20252,TPT,9.0,Persen,-100.0
+30,0,20262,TPT,9.0,Persen,-100.0
+31,0,20202,TPT,9.2,Persen,
+31,0,20212,TPT,9.2,Persen,-100.0
+31,0,20222,TPT,9.2,Persen,-100.0
+31,0,20232,TPT,9.2,Persen,-100.0
+31,0,20242,TPT,9.2,Persen,-100.0
+31,0,20252,TPT,9.2,Persen,-100.0
+31,0,20262,TPT,9.2,Persen,-100.0
+32,0,20202,TPT,9.4,Persen,
+32,0,20212,TPT,9.4,Persen,-100.0
+32,0,20222,TPT,9.4,Persen,-100.0
+32,0,20232,TPT,9.4,Persen,-100.0
+32,0,20242,TPT,9.4,Persen,-100.0
+32,0,20252,TPT,9.4,Persen,-100.0
+32,0,20262,TPT,9.4,Persen,-100.0
+33,0,20202,TPT,9.6,Persen,
+33,0,20212,TPT,9.6,Persen,-100.0
+33,0,20222,TPT,9.6,Persen,-100.0
+33,0,20232,TPT,9.6,Persen,-100.0
+33,0,20242,TPT,9.6,Persen,-100.0
+33,0,20252,TPT,9.6,Persen,-100.0
+33,0,20262,TPT,9.6,Persen,-100.0
+34,0,20202,TPT,9.8,Persen,
+34,0,20212,TPT,9.8,Persen,-100.0
+34,0,20222,TPT,9.8,Persen,-100.0
+34,0,20232,TPT,9.8,Persen,-100.0
+34,0,20242,TPT,9.8,Persen,-100.0
+34,0,20252,TPT,9.8,Persen,-100.0
+34,0,20262,TPT,9.8,Persen,-100.0
+35,0,20202,TPT,10.0,Persen,
+35,0,20212,TPT,10.0,Persen,-100.0
+35,0,20222,TPT,10.0,Persen,-100.0
+35,0,20232,TPT,10.0,Persen,-100.0
+35,0,20242,TPT,10.0,Persen,-100.0
+35,0,20252,TPT,10.0,Persen,-100.0
+35,0,20262,TPT,10.0,Persen,-100.0
+36,0,20202,TPT,10.2,Persen,
+36,0,20212,TPT,10.2,Persen,-100.0
+36,0,20222,TPT,10.2,Persen,-100.0
+36,0,20232,TPT,10.2,Persen,-100.0
+36,0,20242,TPT,10.2,Persen,-100.0
+36,0,20252,TPT,10.2,Persen,-100.0
+36,0,20262,TPT,10.2,Persen,-100.0
+37,0,20202,TPT,10.4,Persen,
+37,0,20212,TPT,10.4,Persen,-100.0
+37,0,20222,TPT,10.4,Persen,-100.0
+37,0,20232,TPT,10.4,Persen,-100.0
+37,0,20242,TPT,10.4,Persen,-100.0
+37,0,20252,TPT,10.4,Persen,-100.0
+37,0,20262,TPT,10.4,Persen,-100.0
+38,0,20202,TPT,10.6,Persen,
+38,0,20212,TPT,10.6,Persen,-100.0
+38,0,20222,TPT,10.6,Persen,-100.0
+38,0,20232,TPT,10.6,Persen,-100.0
+38,0,20242,TPT,10.6,Persen,-100.0
+38,0,20252,TPT,10.6,Persen,-100.0
+38,0,20262,TPT,10.6,Persen,-100.0
+1,0,20202,UMP,2050000.0,Rupiah,64062400.0
+1,0,20212,UMP,2150000.0,Rupiah,67187400.0
+1,0,20222,UMP,2250000.0,Rupiah,70312400.0
+1,0,20232,UMP,2350000.0,Rupiah,73437400.0
+1,0,20242,UMP,2450000.0,Rupiah,76562400.0
+1,0,20252,UMP,2550000.0,Rupiah,79687400.0
+1,0,20262,UMP,2650000.0,Rupiah,82812400.0
+2,0,20202,UMP,2100000.0,Rupiah,61764605.88
+2,0,20212,UMP,2200000.0,Rupiah,64705782.35
+2,0,20222,UMP,2300000.0,Rupiah,67646958.82
+2,0,20232,UMP,2400000.0,Rupiah,70588135.29
+2,0,20242,UMP,2500000.0,Rupiah,73529311.76
+2,0,20252,UMP,2600000.0,Rupiah,76470488.24
+2,0,20262,UMP,2700000.0,Rupiah,79411664.71
+3,0,20202,UMP,2150000.0,Rupiah,59722122.22
+3,0,20212,UMP,2250000.0,Rupiah,62499900.0
+3,0,20222,UMP,2350000.0,Rupiah,65277677.78
+3,0,20232,UMP,2450000.0,Rupiah,68055455.56
+3,0,20242,UMP,2550000.0,Rupiah,70833233.33
+3,0,20252,UMP,2650000.0,Rupiah,73611011.11
+3,0,20262,UMP,2750000.0,Rupiah,76388788.89
+4,0,20202,UMP,2200000.0,Rupiah,57894636.84
+4,0,20212,UMP,2300000.0,Rupiah,60526215.79
+4,0,20222,UMP,2400000.0,Rupiah,63157794.74
+4,0,20232,UMP,2500000.0,Rupiah,65789373.68
+4,0,20242,UMP,2600000.0,Rupiah,68420952.63
+4,0,20252,UMP,2700000.0,Rupiah,71052531.58
+4,0,20262,UMP,2800000.0,Rupiah,73684110.53
+5,0,20202,UMP,2250000.0,Rupiah,56249900.0
+5,0,20212,UMP,2350000.0,Rupiah,58749900.0
+5,0,20222,UMP,2450000.0,Rupiah,61249900.0
+5,0,20232,UMP,2550000.0,Rupiah,63749900.0
+5,0,20242,UMP,2650000.0,Rupiah,66249900.0
+5,0,20252,UMP,2750000.0,Rupiah,68749900.0
+5,0,20262,UMP,2850000.0,Rupiah,71249900.0
+6,0,20202,UMP,2300000.0,Rupiah,54761804.76
+6,0,20212,UMP,2400000.0,Rupiah,57142757.14
+6,0,20222,UMP,2500000.0,Rupiah,59523709.52
+6,0,20232,UMP,2600000.0,Rupiah,61904661.9
+6,0,20242,UMP,2700000.0,Rupiah,64285614.29
+6,0,20252,UMP,2800000.0,Rupiah,66666566.67
+6,0,20262,UMP,2900000.0,Rupiah,69047519.05
+7,0,20202,UMP,2350000.0,Rupiah,53408990.91
+7,0,20212,UMP,2450000.0,Rupiah,55681718.18
+7,0,20222,UMP,2550000.0,Rupiah,57954445.45
+7,0,20232,UMP,2650000.0,Rupiah,60227172.73
+7,0,20242,UMP,2750000.0,Rupiah,62499900.0
+7,0,20252,UMP,2850000.0,Rupiah,64772627.27
+7,0,20262,UMP,2950000.0,Rupiah,67045354.55
+8,0,20202,UMP,2400000.0,Rupiah,52173813.04
+8,0,20212,UMP,2500000.0,Rupiah,54347726.09
+8,0,20222,UMP,2600000.0,Rupiah,56521639.13
+8,0,20232,UMP,2700000.0,Rupiah,58695552.17
+8,0,20242,UMP,2800000.0,Rupiah,60869465.22
+8,0,20252,UMP,2900000.0,Rupiah,63043378.26
+8,0,20262,UMP,3000000.0,Rupiah,65217291.3
+9,0,20202,UMP,2450000.0,Rupiah,51041566.67
+9,0,20212,UMP,2550000.0,Rupiah,53124900.0
+9,0,20222,UMP,2650000.0,Rupiah,55208233.33
+9,0,20232,UMP,2750000.0,Rupiah,57291566.67
+9,0,20242,UMP,2850000.0,Rupiah,59374900.0
+9,0,20252,UMP,2950000.0,Rupiah,61458233.33
+9,0,20262,UMP,3050000.0,Rupiah,63541566.67
+10,0,20202,UMP,2500000.0,Rupiah,49999900.0
+10,0,20212,UMP,2600000.0,Rupiah,51999900.0
+10,0,20222,UMP,2700000.0,Rupiah,53999900.0
+10,0,20232,UMP,2800000.0,Rupiah,55999900.0
+10,0,20242,UMP,2900000.0,Rupiah,57999900.0
+10,0,20252,UMP,3000000.0,Rupiah,59999900.0
+10,0,20262,UMP,3100000.0,Rupiah,61999900.0
+11,0,20202,UMP,2550000.0,Rupiah,49038361.54
+11,0,20212,UMP,2650000.0,Rupiah,50961438.46
+11,0,20222,UMP,2750000.0,Rupiah,52884515.38
+11,0,20232,UMP,2850000.0,Rupiah,54807592.31
+11,0,20242,UMP,2950000.0,Rupiah,56730669.23
+11,0,20252,UMP,3050000.0,Rupiah,58653746.15
+11,0,20262,UMP,3150000.0,Rupiah,60576823.08
+12,0,20202,UMP,2600000.0,Rupiah,48148048.15
+12,0,20212,UMP,2700000.0,Rupiah,49999900.0
+12,0,20222,UMP,2800000.0,Rupiah,51851751.85
+12,0,20232,UMP,2900000.0,Rupiah,53703603.7
+12,0,20242,UMP,3000000.0,Rupiah,55555455.56
+12,0,20252,UMP,3100000.0,Rupiah,57407307.41
+12,0,20262,UMP,3200000.0,Rupiah,59259159.26
+13,0,20202,UMP,2650000.0,Rupiah,47321328.57
+13,0,20212,UMP,2750000.0,Rupiah,49107042.86
+13,0,20222,UMP,2850000.0,Rupiah,50892757.14
+13,0,20232,UMP,2950000.0,Rupiah,52678471.43
+13,0,20242,UMP,3050000.0,Rupiah,54464185.71
+13,0,20252,UMP,3150000.0,Rupiah,56249900.0
+13,0,20262,UMP,3250000.0,Rupiah,58035614.29
+14,0,20202,UMP,2700000.0,Rupiah,46551624.14
+14,0,20212,UMP,2800000.0,Rupiah,48275762.07
+14,0,20222,UMP,2900000.0,Rupiah,49999900.0
+14,0,20232,UMP,3000000.0,Rupiah,51724037.93
+14,0,20242,UMP,3100000.0,Rupiah,53448175.86
+14,0,20252,UMP,3200000.0,Rupiah,55172313.79
+14,0,20262,UMP,3300000.0,Rupiah,56896451.72
+15,0,20202,UMP,2750000.0,Rupiah,45833233.33
+15,0,20212,UMP,2850000.0,Rupiah,47499900.0
+15,0,20222,UMP,2950000.0,Rupiah,49166566.67
+15,0,20232,UMP,3050000.0,Rupiah,50833233.33
+15,0,20242,UMP,3150000.0,Rupiah,52499900.0
+15,0,20252,UMP,3250000.0,Rupiah,54166566.67
+15,0,20262,UMP,3350000.0,Rupiah,55833233.33
+16,0,20202,UMP,2800000.0,Rupiah,45161190.32
+16,0,20212,UMP,2900000.0,Rupiah,46774093.55
+16,0,20222,UMP,3000000.0,Rupiah,48386996.77
+16,0,20232,UMP,3100000.0,Rupiah,49999900.0
+16,0,20242,UMP,3200000.0,Rupiah,51612803.23
+16,0,20252,UMP,3300000.0,Rupiah,53225706.45
+16,0,20262,UMP,3400000.0,Rupiah,54838609.68
+17,0,20202,UMP,2850000.0,Rupiah,44531150.0
+17,0,20212,UMP,2950000.0,Rupiah,46093650.0
+17,0,20222,UMP,3050000.0,Rupiah,47656150.0
+17,0,20232,UMP,3150000.0,Rupiah,49218650.0
+17,0,20242,UMP,3250000.0,Rupiah,50781150.0
+17,0,20252,UMP,3350000.0,Rupiah,52343650.0
+17,0,20262,UMP,3450000.0,Rupiah,53906150.0
+18,0,20202,UMP,2900000.0,Rupiah,43939293.94
+18,0,20212,UMP,3000000.0,Rupiah,45454445.45
+18,0,20222,UMP,3100000.0,Rupiah,46969596.97
+18,0,20232,UMP,3200000.0,Rupiah,48484748.48
+18,0,20242,UMP,3300000.0,Rupiah,49999900.0
+18,0,20252,UMP,3400000.0,Rupiah,51515051.52
+18,0,20262,UMP,3500000.0,Rupiah,53030203.03
+19,0,20202,UMP,2950000.0,Rupiah,43382252.94
+19,0,20212,UMP,3050000.0,Rupiah,44852841.18
+19,0,20222,UMP,3150000.0,Rupiah,46323429.41
+19,0,20232,UMP,3250000.0,Rupiah,47794017.65
+19,0,20242,UMP,3350000.0,Rupiah,49264605.88
+19,0,20252,UMP,3450000.0,Rupiah,50735194.12
+19,0,20262,UMP,3550000.0,Rupiah,52205782.35
+20,0,20202,UMP,3000000.0,Rupiah,42857042.86
+20,0,20212,UMP,3100000.0,Rupiah,44285614.29
+20,0,20222,UMP,3200000.0,Rupiah,45714185.71
+20,0,20232,UMP,3300000.0,Rupiah,47142757.14
+20,0,20242,UMP,3400000.0,Rupiah,48571328.57
+20,0,20252,UMP,3500000.0,Rupiah,49999900.0
+20,0,20262,UMP,3600000.0,Rupiah,51428471.43
+21,0,20202,UMP,3050000.0,Rupiah,42361011.11
+21,0,20212,UMP,3150000.0,Rupiah,43749900.0
+21,0,20222,UMP,3250000.0,Rupiah,45138788.89
+21,0,20232,UMP,3350000.0,Rupiah,46527677.78
+21,0,20242,UMP,3450000.0,Rupiah,47916566.67
+21,0,20252,UMP,3550000.0,Rupiah,49305455.56
+21,0,20262,UMP,3650000.0,Rupiah,50694344.44
+22,0,20202,UMP,3100000.0,Rupiah,41891791.89
+22,0,20212,UMP,3200000.0,Rupiah,43243143.24
+22,0,20222,UMP,3300000.0,Rupiah,44594494.59
+22,0,20232,UMP,3400000.0,Rupiah,45945845.95
+22,0,20242,UMP,3500000.0,Rupiah,47297197.3
+22,0,20252,UMP,3600000.0,Rupiah,48648548.65
+22,0,20262,UMP,3700000.0,Rupiah,49999900.0
+23,0,20202,UMP,3150000.0,Rupiah,41447268.42
+23,0,20212,UMP,3250000.0,Rupiah,42763057.89
+23,0,20222,UMP,3350000.0,Rupiah,44078847.37
+23,0,20232,UMP,3450000.0,Rupiah,45394636.84
+23,0,20242,UMP,3550000.0,Rupiah,46710426.32
+23,0,20252,UMP,3650000.0,Rupiah,48026215.79
+23,0,20262,UMP,3750000.0,Rupiah,49342005.26
+24,0,20202,UMP,3200000.0,Rupiah,41025541.03
+24,0,20212,UMP,3300000.0,Rupiah,42307592.31
+24,0,20222,UMP,3400000.0,Rupiah,43589643.59
+24,0,20232,UMP,3500000.0,Rupiah,44871694.87
+24,0,20242,UMP,3600000.0,Rupiah,46153746.15
+24,0,20252,UMP,3700000.0,Rupiah,47435797.44
+24,0,20262,UMP,3800000.0,Rupiah,48717848.72
+25,0,20202,UMP,3250000.0,Rupiah,40624900.0
+25,0,20212,UMP,3350000.0,Rupiah,41874900.0
+25,0,20222,UMP,3450000.0,Rupiah,43124900.0
+25,0,20232,UMP,3550000.0,Rupiah,44374900.0
+25,0,20242,UMP,3650000.0,Rupiah,45624900.0
+25,0,20252,UMP,3750000.0,Rupiah,46874900.0
+25,0,20262,UMP,3850000.0,Rupiah,48124900.0
+26,0,20202,UMP,3300000.0,Rupiah,40243802.44
+26,0,20212,UMP,3400000.0,Rupiah,41463314.63
+26,0,20222,UMP,3500000.0,Rupiah,42682826.83
+26,0,20232,UMP,3600000.0,Rupiah,43902339.02
+26,0,20242,UMP,3700000.0,Rupiah,45121851.22
+26,0,20252,UMP,3800000.0,Rupiah,46341363.41
+26,0,20262,UMP,3900000.0,Rupiah,47560875.61
+27,0,20202,UMP,3350000.0,Rupiah,39880852.38
+27,0,20212,UMP,3450000.0,Rupiah,41071328.57
+27,0,20222,UMP,3550000.0,Rupiah,42261804.76
+27,0,20232,UMP,3650000.0,Rupiah,43452280.95
+27,0,20242,UMP,3750000.0,Rupiah,44642757.14
+27,0,20252,UMP,3850000.0,Rupiah,45833233.33
+27,0,20262,UMP,3950000.0,Rupiah,47023709.52
+28,0,20202,UMP,3400000.0,Rupiah,39534783.72
+28,0,20212,UMP,3500000.0,Rupiah,40697574.42
+28,0,20222,UMP,3600000.0,Rupiah,41860365.12
+28,0,20232,UMP,3700000.0,Rupiah,43023155.81
+28,0,20242,UMP,3800000.0,Rupiah,44185946.51
+28,0,20252,UMP,3900000.0,Rupiah,45348737.21
+28,0,20262,UMP,4000000.0,Rupiah,46511527.91
+29,0,20202,UMP,3450000.0,Rupiah,39204445.45
+29,0,20212,UMP,3550000.0,Rupiah,40340809.09
+29,0,20222,UMP,3650000.0,Rupiah,41477172.73
+29,0,20232,UMP,3750000.0,Rupiah,42613536.36
+29,0,20242,UMP,3850000.0,Rupiah,43749900.0
+29,0,20252,UMP,3950000.0,Rupiah,44886263.64
+29,0,20262,UMP,4050000.0,Rupiah,46022627.27
+30,0,20202,UMP,3500000.0,Rupiah,38888788.89
+30,0,20212,UMP,3600000.0,Rupiah,39999900.0
+30,0,20222,UMP,3700000.0,Rupiah,41111011.11
+30,0,20232,UMP,3800000.0,Rupiah,42222122.22
+30,0,20242,UMP,3900000.0,Rupiah,43333233.33
+30,0,20252,UMP,4000000.0,Rupiah,44444344.44
+30,0,20262,UMP,4100000.0,Rupiah,45555455.56
+31,0,20202,UMP,3550000.0,Rupiah,38586856.52
+31,0,20212,UMP,3650000.0,Rupiah,39673813.04
+31,0,20222,UMP,3750000.0,Rupiah,40760769.57
+31,0,20232,UMP,3850000.0,Rupiah,41847726.09
+31,0,20242,UMP,3950000.0,Rupiah,42934682.61
+31,0,20252,UMP,4050000.0,Rupiah,44021639.13
+31,0,20262,UMP,4150000.0,Rupiah,45108595.65
+32,0,20202,UMP,3600000.0,Rupiah,38297772.34
+32,0,20212,UMP,3700000.0,Rupiah,39361602.13
+32,0,20222,UMP,3800000.0,Rupiah,40425431.91
+32,0,20232,UMP,3900000.0,Rupiah,41489261.7
+32,0,20242,UMP,4000000.0,Rupiah,42553091.49
+32,0,20252,UMP,4100000.0,Rupiah,43616921.28
+32,0,20262,UMP,4200000.0,Rupiah,44680751.06
+33,0,20202,UMP,3650000.0,Rupiah,38020733.33
+33,0,20212,UMP,3750000.0,Rupiah,39062400.0
+33,0,20222,UMP,3850000.0,Rupiah,40104066.67
+33,0,20232,UMP,3950000.0,Rupiah,41145733.33
+33,0,20242,UMP,4050000.0,Rupiah,42187400.0
+33,0,20252,UMP,4150000.0,Rupiah,43229066.67
+33,0,20262,UMP,4250000.0,Rupiah,44270733.33
+34,0,20202,UMP,3700000.0,Rupiah,37755002.04
+34,0,20212,UMP,3800000.0,Rupiah,38775410.2
+34,0,20222,UMP,3900000.0,Rupiah,39795818.37
+34,0,20232,UMP,4000000.0,Rupiah,40816226.53
+34,0,20242,UMP,4100000.0,Rupiah,41836634.69
+34,0,20252,UMP,4200000.0,Rupiah,42857042.86
+34,0,20262,UMP,4300000.0,Rupiah,43877451.02
+35,0,20202,UMP,3750000.0,Rupiah,37499900.0
+35,0,20212,UMP,3850000.0,Rupiah,38499900.0
+35,0,20222,UMP,3950000.0,Rupiah,39499900.0
+35,0,20232,UMP,4050000.0,Rupiah,40499900.0
+35,0,20242,UMP,4150000.0,Rupiah,41499900.0
+35,0,20252,UMP,4250000.0,Rupiah,42499900.0
+35,0,20262,UMP,4350000.0,Rupiah,43499900.0
+36,0,20202,UMP,3800000.0,Rupiah,37254801.96
+36,0,20212,UMP,3900000.0,Rupiah,38235194.12
+36,0,20222,UMP,4000000.0,Rupiah,39215586.27
+36,0,20232,UMP,4100000.0,Rupiah,40195978.43
+36,0,20242,UMP,4200000.0,Rupiah,41176370.59
+36,0,20252,UMP,4300000.0,Rupiah,42156762.75
+36,0,20262,UMP,4400000.0,Rupiah,43137154.9
+37,0,20202,UMP,3850000.0,Rupiah,37019130.77
+37,0,20212,UMP,3950000.0,Rupiah,37980669.23
+37,0,20222,UMP,4050000.0,Rupiah,38942207.69
+37,0,20232,UMP,4150000.0,Rupiah,39903746.15
+37,0,20242,UMP,4250000.0,Rupiah,40865284.62
+37,0,20252,UMP,4350000.0,Rupiah,41826823.08
+37,0,20262,UMP,4450000.0,Rupiah,42788361.54
+38,0,20202,UMP,3900000.0,Rupiah,36792352.83
+38,0,20212,UMP,4000000.0,Rupiah,37735749.06
+38,0,20222,UMP,4100000.0,Rupiah,38679145.28
+38,0,20232,UMP,4200000.0,Rupiah,39622541.51
+38,0,20242,UMP,4300000.0,Rupiah,40565937.74
+38,0,20252,UMP,4400000.0,Rupiah,41509333.96
+38,0,20262,UMP,4500000.0,Rupiah,42452730.19

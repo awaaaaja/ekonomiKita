@@ -32,3 +32,12 @@ Thumbs.db
 
 # Pentaho
 *.log
+
+# Deliverables & Project Documents
+DELIVERABLE_1_AI_AGENTS.md
+DELIVERABLE_2_PRD.md
+DELIVERABLE_3_BUILD_PROMPTS.md
+DELIVERABLE_4_PENTAHO_KTR_KJB.md
+EkonomiKita_Project_Plan.md
+Master_Prompt_EkonomiKita_Pentaho.md
+PROGRESS_EkonomiKita.md

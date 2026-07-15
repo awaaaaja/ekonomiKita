@@ -84,6 +84,8 @@ CREATE TABLE IF NOT EXISTS staging_ekonomi (
 -- =============================================================
 -- Entry khusus untuk NULL id_sektor (TPT & UMP)
 -- =============================================================
+SET SQL_MODE='NO_AUTO_VALUE_ON_ZERO';
 INSERT INTO dim_sektor (id_sektor, nama_sektor, kategori_lapangan_usaha, kode_klu)
 VALUES (0, 'N/A', 'Tidak Berlaku', 'N/A')
 ON DUPLICATE KEY UPDATE nama_sektor = nama_sektor;
+SET SQL_MODE='';

@@ -65,8 +65,12 @@ INSERT INTO dim_provinsi (nama_provinsi, kode_bps, pulau, latitude, longitude) V
 ON DUPLICATE KEY UPDATE kode_bps = VALUES(kode_bps);
 
 -- =============================================================
--- Seed: dim_sektor (17 sektor lapangan usaha BPS)
+-- Seed: dim_sektor (17 sektor lapangan usaha BPS + N/A)
 -- =============================================================
+INSERT INTO dim_sektor (id_sektor, nama_sektor, kategori_lapangan_usaha, kode_klu) VALUES
+(0, 'N/A', 'Tidak Berlaku', 'N/A')
+ON DUPLICATE KEY UPDATE nama_sektor = nama_sektor;
+
 INSERT INTO dim_sektor (nama_sektor, kategori_lapangan_usaha, kode_klu) VALUES
 ('Pertanian, Kehutanan, dan Perikanan',                    'Primer', 'A'),
 ('Pertambangan dan Penggalian',                            'Primer', 'B'),
